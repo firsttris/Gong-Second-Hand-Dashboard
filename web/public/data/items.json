@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-11T23:11:07.011263+00:00",
+  "generated_at": "2026-12-12T21:55:55.166605+00:00",
   "source": "gong-galaxy",
-  "total_items": 76,
+  "total_items": 72,
   "interests": [],
   "new_items": 0,
   "items": [
@@ -22,7 +22,7 @@
         "crm_wingexpert",
         "main_collection:occasions-stabs"
       ],
-      "updated_at": "2026-12-12T00:11:05+01:00",
+      "updated_at": "2026-12-12T22:55:53+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57519860908407"
@@ -51,7 +51,7 @@
         "crm_wingexpert",
         "main_collection:occasions-stabs"
       ],
-      "updated_at": "2026-12-12T00:11:05+01:00",
+      "updated_at": "2026-12-12T22:55:53+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57519938732407"
@@ -80,7 +80,7 @@
         "crm_wingexpert",
         "main_collection:occasions-stabs"
       ],
-      "updated_at": "2026-12-12T00:11:05+01:00",
+      "updated_at": "2026-12-12T22:55:53+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57519945974135"
@@ -108,7 +108,7 @@
       "tags": [
         "main_collection:occasions-fuselages"
       ],
-      "updated_at": "2026-12-12T00:11:06+01:00",
+      "updated_at": "2026-12-12T22:55:54+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57675645092215"
@@ -140,39 +140,12 @@
         "gift26",
         "main_collection:occasions-stabs"
       ],
-      "updated_at": "2026-12-12T00:11:05+01:00",
+      "updated_at": "2026-12-12T22:55:53+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57763320725879"
       ],
       "variant_base": "3XL",
-      "variant_sizes": [],
-      "variant_colors": [],
-      "is_new": false
-    },
-    {
-      "id": "product-15625792422263",
-      "title": "Foil Stab Curve H V3 FG - L Second Choix 16174",
-      "variant_title": "L",
-      "price_eur": 99.0,
-      "compare_at_price_eur": 139.0,
-      "discount_percent": 28.8,
-      "available": true,
-      "url": "https://www.gong-galaxy.com/en/products/gong-foil-stab-curve-h-fg-sc16174",
-      "image_url": "https://cdn.shopify.com/s/files/1/0791/5975/5071/files/1500-25-FOIL-STABS-PERF_SERIES-FIBERGLASS-CURVE_H-M-39-GONGFOIL-01_7e687062-d2ce-4ac9-ab06-d856536ff85e.jpg?v=1755678410",
-      "collection": "Stabs",
-      "item_type": "stab",
-      "product_type": "second_life",
-      "tags": [
-        "crm_wingintermediaire",
-        "main_collection:occasions-stabs"
-      ],
-      "updated_at": "2026-12-12T00:11:05+01:00",
-      "variant_count": 1,
-      "variant_ids": [
-        "57813054194039"
-      ],
-      "variant_base": "L",
       "variant_sizes": [],
       "variant_colors": [],
       "is_new": false
@@ -193,7 +166,7 @@
       "tags": [
         "main_collection:occasions-stabs"
       ],
-      "updated_at": "2026-12-12T00:11:05+01:00",
+      "updated_at": "2026-12-12T22:55:53+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57676985467255"
@@ -223,7 +196,7 @@
       "tags": [
         "main_collection:occasions-stabs"
       ],
-      "updated_at": "2026-12-12T00:11:05+01:00",
+      "updated_at": "2026-12-12T22:55:53+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57676990742903"
@@ -254,7 +227,7 @@
         "crm_wingexpert",
         "main_collection:occasions-fuselages"
       ],
-      "updated_at": "2026-12-12T00:11:06+01:00",
+      "updated_at": "2026-12-12T22:55:54+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57519844426103"
@@ -281,7 +254,7 @@
         "crm_wingexpert",
         "main_collection:occasions-fuselages"
       ],
-      "updated_at": "2026-12-12T00:11:06+01:00",
+      "updated_at": "2026-12-12T22:55:54+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57519831843191"
@@ -308,7 +281,7 @@
         "crm_wingexpert",
         "main_collection:occasions-frontwing"
       ],
-      "updated_at": "2026-12-12T00:11:05+01:00",
+      "updated_at": "2026-12-12T22:55:53+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57517158170999"
@@ -335,7 +308,7 @@
         "crm_wingexpert",
         "main_collection:occasions-frontwing"
       ],
-      "updated_at": "2026-12-12T00:11:05+01:00",
+      "updated_at": "2026-12-12T22:55:53+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57519586476407"
@@ -362,7 +335,7 @@
         "crm_wingexpert",
         "main_collection:occasions-frontwing"
       ],
-      "updated_at": "2026-12-12T00:11:05+01:00",
+      "updated_at": "2026-12-12T22:55:53+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57673247261047"
@@ -389,7 +362,7 @@
         "crm_wingexpert",
         "main_collection:occasions-frontwing"
       ],
-      "updated_at": "2026-12-12T00:11:05+01:00",
+      "updated_at": "2026-12-12T22:55:53+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57676906758519"
@@ -415,7 +388,7 @@
       "tags": [
         "main_collection:occasions-fuselages"
       ],
-      "updated_at": "2026-12-12T00:11:06+01:00",
+      "updated_at": "2026-12-12T22:55:54+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57817249907063"
@@ -445,7 +418,7 @@
       "tags": [
         "main_collection:occasions-fuselages"
       ],
-      "updated_at": "2026-12-12T00:11:06+01:00",
+      "updated_at": "2026-12-12T22:55:54+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57817243484535"
@@ -475,7 +448,7 @@
       "tags": [
         "main_collection:occasions-fuselages"
       ],
-      "updated_at": "2026-12-12T00:11:06+01:00",
+      "updated_at": "2026-12-12T22:55:54+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57817243320695"
@@ -505,7 +478,7 @@
       "tags": [
         "main_collection:occasions-frontwing"
       ],
-      "updated_at": "2026-12-12T00:11:05+01:00",
+      "updated_at": "2026-12-12T22:55:53+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57676904890743"
@@ -513,36 +486,6 @@
       "variant_base": "M",
       "variant_sizes": [],
       "variant_colors": [],
-      "is_new": false
-    },
-    {
-      "id": "product-15625792946551",
-      "title": "Foil Front Wing Curve V3 Atmo - Perf Series - fiberglass XL / Black Second Rate 16175",
-      "variant_title": "fiberglass / XL / Black",
-      "price_eur": 239.0,
-      "compare_at_price_eur": 289.0,
-      "discount_percent": 17.3,
-      "available": true,
-      "url": "https://www.gong-galaxy.com/en/products/gong-foil-front-wing-curve-atmo-sc16175",
-      "image_url": "https://cdn.shopify.com/s/files/1/0791/5975/5071/files/26-1500-FOIL-STABS-PERF_SERIES-FRONT_WING-CURVE-GONGFOIL-01_340cf1c2-caea-4b14-bd4b-8d8d7c861e06.jpg?v=1781169558",
-      "collection": "Front Wings",
-      "item_type": "front_wing",
-      "product_type": "second_life",
-      "tags": [
-        "main_collection:occasions-frontwing"
-      ],
-      "updated_at": "2026-12-12T00:11:05+01:00",
-      "variant_count": 1,
-      "variant_ids": [
-        "57813057438071"
-      ],
-      "variant_base": "fiberglass",
-      "variant_sizes": [
-        "XL"
-      ],
-      "variant_colors": [
-        "Black"
-      ],
       "is_new": false
     },
     {
@@ -561,7 +504,7 @@
       "tags": [
         "main_collection:occasions-frontwing"
       ],
-      "updated_at": "2026-12-12T00:11:05+01:00",
+      "updated_at": "2026-12-12T22:55:53+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57676905120119"
@@ -591,7 +534,7 @@
       "tags": [
         "main_collection:occasions-frontwing"
       ],
-      "updated_at": "2026-12-12T00:11:05+01:00",
+      "updated_at": "2026-12-12T22:55:53+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57673245491575"
@@ -621,7 +564,7 @@
       "tags": [
         "main_collection:occasions-frontwing"
       ],
-      "updated_at": "2026-12-12T00:11:05+01:00",
+      "updated_at": "2026-12-12T22:55:53+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57673236185463"
@@ -652,7 +595,7 @@
         "crm_wingexpert",
         "main_collection:occasions-frontwing"
       ],
-      "updated_at": "2026-12-12T00:11:05+01:00",
+      "updated_at": "2026-12-12T22:55:53+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57517123928439"
@@ -682,7 +625,7 @@
       "tags": [
         "main_collection:occasions-frontwing"
       ],
-      "updated_at": "2026-12-12T00:11:05+01:00",
+      "updated_at": "2026-12-12T22:55:53+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57545074213239"
@@ -712,7 +655,7 @@
       "tags": [
         "main_collection:occasions-frontwing"
       ],
-      "updated_at": "2026-12-12T00:11:05+01:00",
+      "updated_at": "2026-12-12T22:55:53+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57793875345783"
@@ -743,7 +686,7 @@
         "crm_wingexpert",
         "main_collection:occasions-frontwing"
       ],
-      "updated_at": "2026-12-12T00:11:05+01:00",
+      "updated_at": "2026-12-12T22:55:53+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57519807005047"
@@ -774,7 +717,7 @@
         "crm_wingintermediaire",
         "main_collection:occasions-wings"
       ],
-      "updated_at": "2026-12-12T00:11:05+01:00",
+      "updated_at": "2026-12-12T22:55:53+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57813010121079"
@@ -805,7 +748,7 @@
         "main_collection:occasions-wings",
         "YGroup_wing-plus"
       ],
-      "updated_at": "2026-12-12T00:11:05+01:00",
+      "updated_at": "2026-12-12T22:55:53+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57780715159927"
@@ -840,7 +783,7 @@
         "main_collection:occasions-planche-surffoil",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-12T00:11:06+01:00",
+      "updated_at": "2026-12-12T22:55:54+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57715138199927"
@@ -866,7 +809,7 @@
       "tags": [
         "main_collection:occasions-planches-gonflables-wingboard"
       ],
-      "updated_at": "2026-12-12T00:11:06+01:00",
+      "updated_at": "2026-12-12T22:55:54+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57666786361719"
@@ -896,7 +839,7 @@
         "main_collection:occasions-planches-rigides-wingboard",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-12T00:11:05+01:00",
+      "updated_at": "2026-12-12T22:55:53+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57740410552695"
@@ -928,7 +871,7 @@
         "main_collection:occasions-planche-surffoil",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-12T00:11:06+01:00",
+      "updated_at": "2026-12-12T22:55:54+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57511896875383"
@@ -958,7 +901,7 @@
       "tags": [
         "main_collection:occasions-planches-gonflables-wingboard"
       ],
-      "updated_at": "2026-12-12T00:11:06+01:00",
+      "updated_at": "2026-12-12T22:55:54+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57820970254711"
@@ -984,7 +927,7 @@
       "tags": [
         "main_collection:occasions-wings"
       ],
-      "updated_at": "2026-12-12T00:11:05+01:00",
+      "updated_at": "2026-12-12T22:55:53+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57763352183159"
@@ -1018,7 +961,7 @@
         "main_collection:occasions-planches-rigides-wingboard",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-12T00:11:05+01:00",
+      "updated_at": "2026-12-12T22:55:53+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57711520448887"
@@ -1050,7 +993,7 @@
         "xmas_day_3",
         "xmas_day_8"
       ],
-      "updated_at": "2026-12-12T00:11:05+01:00",
+      "updated_at": "2026-12-12T22:55:53+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57824741523831"
@@ -1082,7 +1025,7 @@
         "main_collection:occasions-planche-surffoil",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-12T00:11:06+01:00",
+      "updated_at": "2026-12-12T22:55:54+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57486758871415"
@@ -1093,36 +1036,6 @@
       ],
       "variant_colors": [
         "Black"
-      ],
-      "is_new": false
-    },
-    {
-      "id": "product-15621707759991",
-      "title": "Wing Droid Aramid - Aramid 4,5 m\u00b2 / Black Pink Second Hand 16108",
-      "variant_title": "Aramid / 4,5 m\u00b2 / Black Pink",
-      "price_eur": 489.0,
-      "compare_at_price_eur": 849.0,
-      "discount_percent": 42.4,
-      "available": true,
-      "url": "https://www.gong-galaxy.com/en/products/gong-wing-droid-aramid-26nhnb-oc16108",
-      "image_url": "https://cdn.shopify.com/s/files/1/0791/5975/5071/files/25-1500-WING-TEAM_SERIES-2026-ARAMID-DROID-4_5-BLACK_PINK-GONGWING-NHNB-01_ae06704e-3d7e-43c4-94e4-db31cfd08147.png?v=1769532341",
-      "collection": "Wings",
-      "item_type": "wing",
-      "product_type": "second_life",
-      "tags": [
-        "main_collection:occasions-wings"
-      ],
-      "updated_at": "2026-12-12T00:11:05+01:00",
-      "variant_count": 1,
-      "variant_ids": [
-        "57799492796791"
-      ],
-      "variant_base": "Aramid",
-      "variant_sizes": [
-        "4,5 m\u00b2"
-      ],
-      "variant_colors": [
-        "Black Pink"
       ],
       "is_new": false
     },
@@ -1144,7 +1057,7 @@
         "main_collection:occasions-planches-rigides-wingboard",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-12T00:11:05+01:00",
+      "updated_at": "2026-12-12T22:55:53+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57712311075191"
@@ -1174,7 +1087,7 @@
         "main_collection:occasions-planches-rigides-wingboard",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-12T00:11:05+01:00",
+      "updated_at": "2026-12-12T22:55:53+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57712359899511"
@@ -1204,7 +1117,7 @@
         "main_collection:occasions-planches-rigides-wingboard",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-12T00:11:05+01:00",
+      "updated_at": "2026-12-12T22:55:53+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57712499622263"
@@ -1234,7 +1147,7 @@
         "main_collection:occasions-planches-rigides-wingboard",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-12T00:11:05+01:00",
+      "updated_at": "2026-12-12T22:55:53+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57712552968567"
@@ -1264,7 +1177,7 @@
         "main_collection:occasions-planches-rigides-wingboard",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-12T00:11:05+01:00",
+      "updated_at": "2026-12-12T22:55:53+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57740408291703"
@@ -1294,7 +1207,7 @@
         "main_collection:occasions-planches-rigides-wingboard",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-12T00:11:05+01:00",
+      "updated_at": "2026-12-12T22:55:53+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57715183518071"
@@ -1325,7 +1238,7 @@
         "main_collection:occasions-planches-rigides-wingboard",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-12T00:11:05+01:00",
+      "updated_at": "2026-12-12T22:55:53+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57803075387767"
@@ -1355,7 +1268,7 @@
         "great-deals-20",
         "main_collection:occasions-mats"
       ],
-      "updated_at": "2026-12-12T00:11:06+01:00",
+      "updated_at": "2026-12-12T22:55:54+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57754844922231"
@@ -1383,7 +1296,7 @@
         "main_collection:occasions-planches-rigides-wingboard",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-12T00:11:05+01:00",
+      "updated_at": "2026-12-12T22:55:53+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57712480256375"
@@ -1413,7 +1326,7 @@
         "main_collection:occasions-planches-rigides-wingboard",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-12T00:11:05+01:00",
+      "updated_at": "2026-12-12T22:55:53+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57489028874615"
@@ -1445,7 +1358,7 @@
         "LONGSIZE",
         "main_collection:occasions-wings"
       ],
-      "updated_at": "2026-12-12T00:11:05+01:00",
+      "updated_at": "2026-12-12T22:55:53+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57411785818487"
@@ -1477,7 +1390,7 @@
         "main_collection:occasions-planche-surffoil",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-12T00:11:06+01:00",
+      "updated_at": "2026-12-12T22:55:54+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57318942376311"
@@ -1509,7 +1422,7 @@
         "main_collection:occasions-planche-surffoil",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-12T00:11:06+01:00",
+      "updated_at": "2026-12-12T22:55:54+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57803081548151"
@@ -1544,7 +1457,7 @@
         "main_collection:occasions-planches-rigides-wingboard",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-12T00:11:05+01:00",
+      "updated_at": "2026-12-12T22:55:53+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57803065262455"
@@ -1574,7 +1487,7 @@
         "main_collection:occasions-planche-supfoil",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-12T00:11:06+01:00",
+      "updated_at": "2026-12-12T22:55:54+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57803062870391"
@@ -1604,7 +1517,7 @@
         "great-deals-40",
         "main_collection:occasions-planche-supfoil"
       ],
-      "updated_at": "2026-12-12T00:11:06+01:00",
+      "updated_at": "2026-12-12T22:55:54+01:00",
       "variant_count": 1,
       "variant_ids": [
         "55982174372215"
@@ -1630,7 +1543,7 @@
       "tags": [
         "main_collection:occasions-wings"
       ],
-      "updated_at": "2026-12-12T00:11:05+01:00",
+      "updated_at": "2026-12-12T22:55:53+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57800620507511"
@@ -1662,7 +1575,7 @@
         "main_collection:occasions-planches-rigides-wingboard",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-12T00:11:05+01:00",
+      "updated_at": "2026-12-12T22:55:53+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57786915422583"
@@ -1690,7 +1603,7 @@
       "tags": [
         "main_collection:occasions-wings"
       ],
-      "updated_at": "2026-12-12T00:11:05+01:00",
+      "updated_at": "2026-12-12T22:55:53+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57800615330167"
@@ -1720,7 +1633,7 @@
       "tags": [
         "main_collection:occasions-wings"
       ],
-      "updated_at": "2026-12-12T00:11:05+01:00",
+      "updated_at": "2026-12-12T22:55:53+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57800619196791"
@@ -1752,7 +1665,7 @@
         "main_collection:occasions-planches-rigides-wingboard",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-12T00:11:05+01:00",
+      "updated_at": "2026-12-12T22:55:53+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57764024484215"
@@ -1782,7 +1695,7 @@
         "main_collection:occasions-planche-supfoil",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-12T00:11:06+01:00",
+      "updated_at": "2026-12-12T22:55:54+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57632539443575"
@@ -1813,7 +1726,7 @@
         "gift26",
         "main_collection:occasions-wings"
       ],
-      "updated_at": "2026-12-12T00:11:05+01:00",
+      "updated_at": "2026-12-12T22:55:53+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57763338223991"
@@ -1845,7 +1758,7 @@
         "main_collection:occasions-planches-rigides-wingboard",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-12T00:11:05+01:00",
+      "updated_at": "2026-12-12T22:55:53+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57787213185399"
@@ -1875,7 +1788,7 @@
         "main_collection:occasions-planche-supfoil",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-12T00:11:06+01:00",
+      "updated_at": "2026-12-12T22:55:54+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57803063951735"
@@ -1907,7 +1820,7 @@
         "main_collection:occasions-planche-supfoil",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-12T00:11:06+01:00",
+      "updated_at": "2026-12-12T22:55:54+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57803093999991"
@@ -1938,7 +1851,7 @@
         "gift26",
         "main_collection:occasions-wings"
       ],
-      "updated_at": "2026-12-12T00:11:05+01:00",
+      "updated_at": "2026-12-12T22:55:53+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57763334914423"
@@ -1969,7 +1882,7 @@
         "gift26",
         "main_collection:occasions-wings"
       ],
-      "updated_at": "2026-12-12T00:11:05+01:00",
+      "updated_at": "2026-12-12T22:55:53+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57800607629687"
@@ -2001,7 +1914,7 @@
         "main_collection:occasions-planche-supfoil",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-12T00:11:06+01:00",
+      "updated_at": "2026-12-12T22:55:54+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57448393245047"
@@ -2009,36 +1922,6 @@
       "variant_base": "9'0",
       "variant_sizes": [],
       "variant_colors": [],
-      "is_new": false
-    },
-    {
-      "id": "product-15621711266167",
-      "title": "Wing Droid Light - Team Series - Aramid Light 6 m\u00b2 / White Sky Blue Second Hand 16119",
-      "variant_title": "Aramid Light / 6 m\u00b2 / White Sky Blue",
-      "price_eur": 715.0,
-      "compare_at_price_eur": 969.0,
-      "discount_percent": 26.2,
-      "available": true,
-      "url": "https://www.gong-galaxy.com/en/products/gong-wing-droid-light-26-oc16119",
-      "image_url": "https://cdn.shopify.com/s/files/1/0791/5975/5071/files/26-1500-WING-TEAM_SERIES-2026-LIGHT-ARAMID-DROID-SKYBLUE-GONGWING-01_98854471-6895-45d5-b8a5-d1700e00d4c4.jpg?v=1778679943",
-      "collection": "Wings",
-      "item_type": "wing",
-      "product_type": "second_life",
-      "tags": [
-        "main_collection:occasions-wings"
-      ],
-      "updated_at": "2026-12-12T00:11:05+01:00",
-      "variant_count": 1,
-      "variant_ids": [
-        "57799503937911"
-      ],
-      "variant_base": "Aramid Light",
-      "variant_sizes": [
-        "6 m\u00b2"
-      ],
-      "variant_colors": [
-        "White Sky Blue"
-      ],
       "is_new": false
     },
     {
@@ -2059,7 +1942,7 @@
         "main_collection:occasions-planches-rigides-wingboard",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-12T00:11:05+01:00",
+      "updated_at": "2026-12-12T22:55:53+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57803093377399"
@@ -2091,7 +1974,7 @@
         "main_collection:occasions-planche-supfoil",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-12T00:11:06+01:00",
+      "updated_at": "2026-12-12T22:55:54+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57787151876471"
@@ -2123,7 +2006,7 @@
         "main_collection:occasions-mats",
         "xmas_day_8"
       ],
-      "updated_at": "2026-12-12T00:11:06+01:00",
+      "updated_at": "2026-12-12T22:55:54+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57817250169207"
@@ -2152,7 +2035,7 @@
         "main_collection:wing-foil-wings",
         "xmas_day_8"
       ],
-      "updated_at": "2026-12-12T00:11:05+01:00",
+      "updated_at": "2026-12-12T22:55:53+01:00",
       "variant_count": 8,
       "variant_ids": [
         "57148638953847",
@@ -2196,7 +2079,7 @@
       "tags": [
         "main_collection:occasions-wings"
       ],
-      "updated_at": "2026-12-12T00:11:05+01:00",
+      "updated_at": "2026-12-12T22:55:53+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57352568963447"
@@ -2228,7 +2111,7 @@
         "main_collection:occasions-wings",
         "xmas_day_8"
       ],
-      "updated_at": "2026-12-12T00:11:05+01:00",
+      "updated_at": "2026-12-12T22:55:53+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57813006319991"
@@ -2259,7 +2142,7 @@
         "crm_wingexpert",
         "main_collection:occasions-mats"
       ],
-      "updated_at": "2026-12-12T00:11:06+01:00",
+      "updated_at": "2026-12-12T22:55:54+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57754840662391"
@@ -2291,7 +2174,7 @@
         "main_collection:wing-foil-wings",
         "xmas_day_8"
       ],
-      "updated_at": "2026-12-12T00:11:05+01:00",
+      "updated_at": "2026-12-12T22:55:53+01:00",
       "variant_count": 11,
       "variant_ids": [
         "54893623312759",

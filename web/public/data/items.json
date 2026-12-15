@@ -1,10 +1,1376 @@
 {
-  "generated_at": "2026-12-13T21:14:00.839369+00:00",
+  "generated_at": "2026-12-15T01:17:03.349906+00:00",
   "source": "gong-galaxy",
-  "total_items": 72,
+  "total_items": 114,
   "interests": [],
-  "new_items": 0,
+  "new_items": 44,
   "items": [
+    {
+      "id": "product-15632928833911",
+      "title": "Foil Stab Fuselage V3 Extension - Aluminium 160mm Second Hand 16265",
+      "variant_title": "Aluminium / 160mm",
+      "price_eur": 35.0,
+      "compare_at_price_eur": 45.0,
+      "discount_percent": 22.2,
+      "available": true,
+      "url": "https://www.gong-galaxy.com/en/products/gong-foil-fuselage-rear-extension-oc16265",
+      "image_url": "https://cdn.shopify.com/s/files/1/0791/5975/5071/files/1500-25-FUSELAGE-EXTENSION-160-GONGFOIL-01.png?v=1730800371",
+      "collection": "Fuselages",
+      "item_type": "fuselage",
+      "product_type": "second_life",
+      "tags": [
+        "main_collection:occasions-fuselages"
+      ],
+      "updated_at": "2026-12-15T02:17:02+01:00",
+      "variant_count": 1,
+      "variant_ids": [
+        "57842310087031"
+      ],
+      "variant_base": "Aluminium",
+      "variant_sizes": [
+        "160mm"
+      ],
+      "variant_colors": [],
+      "is_new": true
+    },
+    {
+      "id": "product-15632934371703",
+      "title": "Foil Allvator Alu Mast V1 - 90 cm Second Hand 16287",
+      "variant_title": "90 cm",
+      "price_eur": 39.0,
+      "compare_at_price_eur": 79.0,
+      "discount_percent": 50.6,
+      "available": true,
+      "url": "https://www.gong-galaxy.com/en/products/gong-foil-allvator-aluminium-mast-v1-oc16287",
+      "image_url": "https://cdn.shopify.com/s/files/1/0791/5975/5071/files/90-MAT-ALLVATOR-RISE_ORIGINAL-GONGFOIL-1500_b93f2e89-3606-4ce7-8d7f-f80b1e4761e5.png?v=1721903572",
+      "collection": "Masts",
+      "item_type": "mast",
+      "product_type": "second_life",
+      "tags": [
+        "dropzone2026",
+        "great-deals-20",
+        "main_collection:occasions-mats"
+      ],
+      "updated_at": "2026-12-15T02:17:01+01:00",
+      "variant_count": 1,
+      "variant_ids": [
+        "57842349212023"
+      ],
+      "variant_base": "90 cm",
+      "variant_sizes": [],
+      "variant_colors": [],
+      "is_new": true
+    },
+    {
+      "id": "product-15632938860919",
+      "title": "Wingfoil Luxe Bag - 6'3 BLACK Second Hand 16291",
+      "variant_title": "6'3 / BLACK",
+      "price_eur": 65.0,
+      "compare_at_price_eur": 95.0,
+      "discount_percent": 31.6,
+      "available": true,
+      "url": "https://www.gong-galaxy.com/en/products/gong-wingfoil-board-luxebag-2025-oc16291",
+      "image_url": "https://cdn.shopify.com/s/files/1/0791/5975/5071/files/1500-25-ACCESS-WINGFOIL-BOARD_BAG-LUXE_BAG-GONGACCESS-01_4825a313-288c-4a53-ad64-a93e02b9883c.png?v=1757936198",
+      "collection": "Wing Accessories",
+      "item_type": "wing_accessory",
+      "product_type": "second_life",
+      "tags": [
+        "gift26",
+        "main_collection:occasions-accessoires-wing",
+        "sw26"
+      ],
+      "updated_at": "2026-12-15T02:17:03+01:00",
+      "variant_count": 1,
+      "variant_ids": [
+        "57842393121143"
+      ],
+      "variant_base": "6'3",
+      "variant_sizes": [
+        "BLACK"
+      ],
+      "variant_colors": [],
+      "is_new": true
+    },
+    {
+      "id": "product-15632936960375",
+      "title": "Foil Stab Fluid H V3 - XL Second Hand 16288",
+      "variant_title": "XL",
+      "price_eur": 89.0,
+      "compare_at_price_eur": 169.0,
+      "discount_percent": 47.3,
+      "available": true,
+      "url": "https://www.gong-galaxy.com/en/products/gong-foil-stab-fluid-h-oc16288",
+      "image_url": "https://cdn.shopify.com/s/files/1/0791/5975/5071/files/1500-24-STAB-FLUID-H-M35-04-2_ce49f56e-dc13-4b99-a6c9-847bf7d95faf.jpg?v=1783104415",
+      "collection": "Stabs",
+      "item_type": "stab",
+      "product_type": "second_life",
+      "tags": [
+        "crm_wingexpert",
+        "gift26",
+        "main_collection:occasions-stabs",
+        "xmas_day_8"
+      ],
+      "updated_at": "2026-12-15T02:17:01+01:00",
+      "variant_count": 1,
+      "variant_ids": [
+        "57842378473847"
+      ],
+      "variant_base": "XL",
+      "variant_sizes": [],
+      "variant_colors": [],
+      "is_new": true
+    },
+    {
+      "id": "product-15632929194359",
+      "title": "Foil Tail Wing Veloce XTR V3 ATMO - Pro Team Series - Lower M Second Hand 16266",
+      "variant_title": "Lower / M",
+      "price_eur": 109.0,
+      "compare_at_price_eur": 149.0,
+      "discount_percent": 26.8,
+      "available": true,
+      "url": "https://www.gong-galaxy.com/en/products/gong-tail-wing-veloce-xtr-atmo-oc16266",
+      "image_url": "https://cdn.shopify.com/s/files/1/0791/5975/5071/files/26-1500-FOIL-TAIL_WING-PRO_TEAM_SERIES-VELOCE_XTR_LOWER-GONGFOIL-01.jpg?v=1792076796",
+      "collection": "Stabs",
+      "item_type": "stab",
+      "product_type": "second_life",
+      "tags": [
+        "main_collection:occasions-stabs",
+        "xmas_day_8",
+        "xmas_day_9"
+      ],
+      "updated_at": "2026-12-15T02:17:01+01:00",
+      "variant_count": 1,
+      "variant_ids": [
+        "57842314510711"
+      ],
+      "variant_base": "Lower",
+      "variant_sizes": [
+        "M"
+      ],
+      "variant_colors": [],
+      "is_new": true
+    },
+    {
+      "id": "product-15632939319671",
+      "title": "Foil Tail Wing Supra Trail V3 Atmo - Pro Team Series - Upper XL Second Hand 16293",
+      "variant_title": "Upper / XL",
+      "price_eur": 115.0,
+      "compare_at_price_eur": 159.0,
+      "discount_percent": 27.7,
+      "available": true,
+      "url": "https://www.gong-galaxy.com/en/products/gong-tail-wing-supra-trail-atmo-oc16293",
+      "image_url": "https://cdn.shopify.com/s/files/1/0791/5975/5071/files/26-1500-FOIL-TAIL_WING-PRO_TEAM_SERIES-SUPRA_TRAIL-GONGFOIL-01_a4282457-8370-4e1f-bb30-d650c112d9bf.jpg?v=1795190584",
+      "collection": "Stabs",
+      "item_type": "stab",
+      "product_type": "second_life",
+      "tags": [
+        "main_collection:occasions-stabs",
+        "xmas_day_8",
+        "xmas_day_9"
+      ],
+      "updated_at": "2026-12-15T02:17:01+01:00",
+      "variant_count": 1,
+      "variant_ids": [
+        "57842396594551"
+      ],
+      "variant_base": "Upper",
+      "variant_sizes": [
+        "XL"
+      ],
+      "variant_colors": [],
+      "is_new": true
+    },
+    {
+      "id": "product-15632939549047",
+      "title": "Foil Tail Wing Veloce XTR V3 ATMO - Pro Team Series - Lower L Second Hand 16294",
+      "variant_title": "Lower / L",
+      "price_eur": 119.0,
+      "compare_at_price_eur": 159.0,
+      "discount_percent": 25.2,
+      "available": true,
+      "url": "https://www.gong-galaxy.com/en/products/gong-tail-wing-veloce-xtr-atmo-oc16294",
+      "image_url": "https://cdn.shopify.com/s/files/1/0791/5975/5071/files/26-1500-FOIL-TAIL_WING-PRO_TEAM_SERIES-VELOCE_XTR_LOWER-GONGFOIL-01.jpg?v=1792076796",
+      "collection": "Stabs",
+      "item_type": "stab",
+      "product_type": "second_life",
+      "tags": [
+        "main_collection:occasions-stabs",
+        "xmas_day_8",
+        "xmas_day_9"
+      ],
+      "updated_at": "2026-12-15T02:17:01+01:00",
+      "variant_count": 1,
+      "variant_ids": [
+        "57842398953847"
+      ],
+      "variant_base": "Lower",
+      "variant_sizes": [
+        "L"
+      ],
+      "variant_colors": [],
+      "is_new": true
+    },
+    {
+      "id": "product-15632929325431",
+      "title": "Foil Front Wing Fluid H V3 - 3XS Second Hand 16267",
+      "variant_title": "3XS",
+      "price_eur": 199.0,
+      "compare_at_price_eur": 399.0,
+      "discount_percent": 50.1,
+      "available": true,
+      "url": "https://www.gong-galaxy.com/en/products/gong-foil-front-wing-fluid-h-oc16267",
+      "image_url": "https://cdn.shopify.com/s/files/1/0791/5975/5071/files/1500-24-FRONT_WING-FLUID_H-M87-01_52fbe545-a170-4195-9a49-9b8a10789393.png?v=1783104404",
+      "collection": "Front Wings",
+      "item_type": "front_wing",
+      "product_type": "second_life",
+      "tags": [
+        "crm_wingexpert",
+        "gift26",
+        "main_collection:occasions-frontwing",
+        "xmas_day_8"
+      ],
+      "updated_at": "2026-12-15T02:17:01+01:00",
+      "variant_count": 1,
+      "variant_ids": [
+        "57842317033847"
+      ],
+      "variant_base": "3XS",
+      "variant_sizes": [],
+      "variant_colors": [],
+      "is_new": true
+    },
+    {
+      "id": "product-15632930505079",
+      "title": "Foil Carbon Mast V2 - 85 cm Second Hand 16274",
+      "variant_title": "85 cm",
+      "price_eur": 275.0,
+      "compare_at_price_eur": 549.0,
+      "discount_percent": 49.9,
+      "available": true,
+      "url": "https://www.gong-galaxy.com/en/products/gong-foil-allvator-carbon-mast-oc16274",
+      "image_url": "https://cdn.shopify.com/s/files/1/0791/5975/5071/files/1500-21-CARBON_MAST_V2-85-GONGFOIL-01_e3af9860-afb2-4379-b76b-74aa93a833c9.png?v=1755694983",
+      "collection": "Masts",
+      "item_type": "mast",
+      "product_type": "second_life",
+      "tags": [
+        "crm_wingexpert",
+        "dropzone2026",
+        "great-deals-20",
+        "great-deals-40",
+        "main_collection:occasions-mats",
+        "xmas_day_8"
+      ],
+      "updated_at": "2026-12-15T02:17:01+01:00",
+      "variant_count": 1,
+      "variant_ids": [
+        "57842328469879"
+      ],
+      "variant_base": "85 cm",
+      "variant_sizes": [],
+      "variant_colors": [],
+      "is_new": true
+    },
+    {
+      "id": "product-15633092247927",
+      "title": "Wing Neutra UPE Aramid - 2,5 m\u00b2 White / Green Second Hand 16302",
+      "variant_title": "2,5 m\u00b2 / White / Green",
+      "price_eur": 289.0,
+      "compare_at_price_eur": 729.0,
+      "discount_percent": 60.4,
+      "available": true,
+      "url": "https://www.gong-galaxy.com/en/products/gong-wing-neutra-upe-aramid-oc16302",
+      "image_url": "https://cdn.shopify.com/s/files/1/0791/5975/5071/files/1500-T-24-WING-UPE_ARAMID-NEUTRA-GREEN-5M-GONGWING-02_6e8833f0-8b0b-4199-b0f0-cfd31137f246.jpg?v=1759842718",
+      "collection": "Wings",
+      "item_type": "wing",
+      "product_type": "second_life",
+      "tags": [
+        "crm_wingdebutant",
+        "dropzone2026",
+        "great-deals-30",
+        "great-deals-40",
+        "main_collection:occasions-wings",
+        "xmas_day_8"
+      ],
+      "updated_at": "2026-12-15T02:17:00+01:00",
+      "variant_count": 1,
+      "variant_ids": [
+        "57843120079223"
+      ],
+      "variant_base": "2,5 m\u00b2",
+      "variant_sizes": [
+        "White"
+      ],
+      "variant_colors": [
+        "Green"
+      ],
+      "is_new": true
+    },
+    {
+      "id": "product-15632930111863",
+      "title": "Foil Front Wing Hyper Trail V3 Atmo - Pro Team Series - Carbon HM S / Black Second Hand 16272",
+      "variant_title": "Carbon HM / S / Black",
+      "price_eur": 359.0,
+      "compare_at_price_eur": 469.0,
+      "discount_percent": 23.5,
+      "available": true,
+      "url": "https://www.gong-galaxy.com/en/products/gong-front-wing-hyper-trail-atmo-oc16272",
+      "image_url": "https://cdn.shopify.com/s/files/1/0791/5975/5071/files/26-1500-FOIL-STABS-PRO_TEAM_SERIES-FRONT_WING-HYPER_TRAIL-GONGFOIL-01_709b1b84-934d-49cf-ab17-793a7aa5967e.jpg?v=1781174036",
+      "collection": "Front Wings",
+      "item_type": "front_wing",
+      "product_type": "second_life",
+      "tags": [
+        "main_collection:occasions-frontwing",
+        "xmas_day_8",
+        "xmas_day_9"
+      ],
+      "updated_at": "2026-12-15T02:17:01+01:00",
+      "variant_count": 1,
+      "variant_ids": [
+        "57842324832631"
+      ],
+      "variant_base": "Carbon HM",
+      "variant_sizes": [
+        "S"
+      ],
+      "variant_colors": [
+        "Black"
+      ],
+      "is_new": true
+    },
+    {
+      "id": "product-15633092477303",
+      "title": "Wing Droid - 3,5 m\u00b2 Navy Second Hand 16305",
+      "variant_title": "3,5 m\u00b2 / Navy",
+      "price_eur": 365.0,
+      "compare_at_price_eur": 665.0,
+      "discount_percent": 45.1,
+      "available": true,
+      "url": "https://www.gong-galaxy.com/en/products/gong-wing-droid-5-oc16305",
+      "image_url": "https://cdn.shopify.com/s/files/1/0791/5975/5071/files/1500-25-WING-PERF_SERIES-DROID-5-NAVY-GONGWING-01_bc5377c5-34d2-4051-8d40-59921c9f21f6.jpg?v=1748961315",
+      "collection": "Wings",
+      "item_type": "wing",
+      "product_type": "second_life",
+      "tags": [
+        "crm_wingintermediaire",
+        "dropzone2026",
+        "great-deals-20",
+        "great-deals-30",
+        "main_collection:occasions-wings",
+        "xmas_day_3"
+      ],
+      "updated_at": "2026-12-15T02:17:00+01:00",
+      "variant_count": 1,
+      "variant_ids": [
+        "57843120570743"
+      ],
+      "variant_base": "3,5 m\u00b2",
+      "variant_sizes": [
+        "Navy"
+      ],
+      "variant_colors": [],
+      "is_new": true
+    },
+    {
+      "id": "product-15632930799991",
+      "title": "Foil Carbon Mast HM 85 cm V2 - 85 cm Second Hand 16276",
+      "variant_title": "85 cm",
+      "price_eur": 399.0,
+      "compare_at_price_eur": 799.0,
+      "discount_percent": 50.1,
+      "available": true,
+      "url": "https://www.gong-galaxy.com/en/products/gong-foil-allvator-carbon-mast-hm-85cm-oc16276",
+      "image_url": "https://cdn.shopify.com/s/files/1/0791/5975/5071/files/gong-foil-allvator-carbon-mast-hm-85cm_IMG_1_3ec9f3ae-ce57-4953-9bc2-b2dde616071b.png?v=1762164520",
+      "collection": "Masts",
+      "item_type": "mast",
+      "product_type": "second_life",
+      "tags": [
+        "dropzone2026",
+        "great-deals-40",
+        "main_collection:occasions-mats",
+        "xmas_day_2",
+        "xmas_day_8"
+      ],
+      "updated_at": "2026-12-15T02:17:01+01:00",
+      "variant_count": 1,
+      "variant_ids": [
+        "57842330599799"
+      ],
+      "variant_base": "85 cm",
+      "variant_sizes": [],
+      "variant_colors": [],
+      "is_new": true
+    },
+    {
+      "id": "product-15633092444535",
+      "title": "Wing Plus - Dacron 5 m\u00b2 / Sky Blue Occasion 16304",
+      "variant_title": "Dacron / 5 m\u00b2 / Sky Blue",
+      "price_eur": 409.0,
+      "compare_at_price_eur": 689.0,
+      "discount_percent": 40.6,
+      "available": true,
+      "url": "https://www.gong-galaxy.com/en/products/gong-wing-plus-26-oc16304",
+      "image_url": "https://cdn.shopify.com/s/files/1/0791/5975/5071/files/25-1500-WING-PERF_SERIES-2026-PLUS-5_0-SKYBLUE-GONGWING-01_53c3d50f-eb5c-47d6-ad51-c5c339e71f16.png?v=1765377135",
+      "collection": "Wings",
+      "item_type": "wing",
+      "product_type": "second_life",
+      "tags": [
+        "main_collection:occasions-wings",
+        "xmas_day_3",
+        "YGroup_wing-plus"
+      ],
+      "updated_at": "2026-12-15T02:17:00+01:00",
+      "variant_count": 1,
+      "variant_ids": [
+        "57843120439671"
+      ],
+      "variant_base": "Dacron",
+      "variant_sizes": [
+        "5 m\u00b2"
+      ],
+      "variant_colors": [
+        "Sky Blue"
+      ],
+      "is_new": true
+    },
+    {
+      "id": "product-15632930013559",
+      "title": "Foil Front Wing Veloce XTR V3 Atmo - Pro Team Series - Carbon HM S / Black Second Hand 16271",
+      "variant_title": "Carbon HM / S / Black",
+      "price_eur": 415.0,
+      "compare_at_price_eur": 519.0,
+      "discount_percent": 20.0,
+      "available": true,
+      "url": "https://www.gong-galaxy.com/en/products/gong-front-wing-veloce-xtr-atmo-oc16271",
+      "image_url": "https://cdn.shopify.com/s/files/1/0791/5975/5071/files/26-1500-FOIL-STABS-PRO_TEAM_SERIES-FRONT_WING-VELOCE_XTR-GONGFOIL-01_6a25a202-8b30-4fc2-a74e-c89d2b8f5250.jpg?v=1781174037",
+      "collection": "Front Wings",
+      "item_type": "front_wing",
+      "product_type": "second_life",
+      "tags": [
+        "main_collection:occasions-frontwing",
+        "xmas_day_8",
+        "xmas_day_9"
+      ],
+      "updated_at": "2026-12-15T02:17:01+01:00",
+      "variant_count": 1,
+      "variant_ids": [
+        "57842322243959"
+      ],
+      "variant_base": "Carbon HM",
+      "variant_sizes": [
+        "S"
+      ],
+      "variant_colors": [
+        "Black"
+      ],
+      "is_new": true
+    },
+    {
+      "id": "product-15633092182391",
+      "title": "Wing Droid Boom - 4,5 m\u00b2 Sky Blue Second Hand 16301",
+      "variant_title": "4,5 m\u00b2 / Sky Blue",
+      "price_eur": 419.0,
+      "compare_at_price_eur": 759.0,
+      "discount_percent": 44.8,
+      "available": true,
+      "url": "https://www.gong-galaxy.com/en/products/gong-wing-droid-boom-5-oc16301",
+      "image_url": "https://cdn.shopify.com/s/files/1/0791/5975/5071/files/1500-25-WING-PERF_SERIES-DROID_BOOM-5-SKYBLUE-GONGWING-01_0d014ab2-49c4-4dcc-9fee-401bf6d033c6.jpg?v=1740472197",
+      "collection": "Wings",
+      "item_type": "wing",
+      "product_type": "second_life",
+      "tags": [
+        "crm_wingintermediaire",
+        "dropzone2026",
+        "great-deals-20",
+        "great-deals-30",
+        "main_collection:occasions-wings",
+        "xmas_day_3"
+      ],
+      "updated_at": "2026-12-15T02:17:00+01:00",
+      "variant_count": 1,
+      "variant_ids": [
+        "57843119718775"
+      ],
+      "variant_base": "4,5 m\u00b2",
+      "variant_sizes": [
+        "Sky Blue"
+      ],
+      "variant_colors": [],
+      "is_new": true
+    },
+    {
+      "id": "product-15632930898295",
+      "title": "Foil Carbon Mast HM 92 cm V2 - 92 cm Second Hand 16277",
+      "variant_title": "92 cm",
+      "price_eur": 425.0,
+      "compare_at_price_eur": 849.0,
+      "discount_percent": 49.9,
+      "available": true,
+      "url": "https://www.gong-galaxy.com/en/products/gong-foil-allvator-carbon-mast-hm-92cm-oc16277",
+      "image_url": "https://cdn.shopify.com/s/files/1/0791/5975/5071/files/gong-foil-allvator-carbon-mast-hm-92cm_IMG_1_d02d177b-a49a-42b5-9dac-5ecd70a25a7b.png?v=1755730093",
+      "collection": "Masts",
+      "item_type": "mast",
+      "product_type": "second_life",
+      "tags": [
+        "dropzone2026",
+        "great-deals-40",
+        "main_collection:occasions-mats",
+        "xmas_day_2",
+        "xmas_day_8"
+      ],
+      "updated_at": "2026-12-15T02:17:01+01:00",
+      "variant_count": 1,
+      "variant_ids": [
+        "57842332008823"
+      ],
+      "variant_base": "92 cm",
+      "variant_sizes": [],
+      "variant_colors": [],
+      "is_new": true
+    },
+    {
+      "id": "product-15632919429495",
+      "title": "Wing Foil Board Stunt FSP Pro - 4'6 Second Hand 16263",
+      "variant_title": "4'6",
+      "price_eur": 469.0,
+      "compare_at_price_eur": 949.0,
+      "discount_percent": 50.6,
+      "available": true,
+      "url": "https://www.gong-galaxy.com/en/products/gong-wing-foil-board-stunt-fsp-pro-oc16263",
+      "image_url": "https://cdn.shopify.com/s/files/1/0791/5975/5071/files/1500-24-WING_BOARDS-FSP_PRO-STUNT-4_6-GONGWING-01_642e582c-890c-4961-a86b-8928d06ee38f.png?v=1755713314",
+      "collection": "Rigid Wingboards",
+      "item_type": "rigid_board",
+      "product_type": "second_life",
+      "tags": [
+        "board_rigide",
+        "crm_wingexpert",
+        "main_collection:occasions-planches-rigides-wingboard",
+        "OVERSIZE"
+      ],
+      "updated_at": "2026-12-15T02:17:00+01:00",
+      "variant_count": 1,
+      "variant_ids": [
+        "57842251891063"
+      ],
+      "variant_base": "4'6",
+      "variant_sizes": [],
+      "variant_colors": [],
+      "is_new": true
+    },
+    {
+      "id": "product-15632930341239",
+      "title": "Foil Front Wing Supra Trail V3 Atmo - Pro Team Series - Carbon HM XL / Black Second Hand 16273",
+      "variant_title": "Carbon HM / XL / Black",
+      "price_eur": 469.0,
+      "compare_at_price_eur": 599.0,
+      "discount_percent": 21.7,
+      "available": true,
+      "url": "https://www.gong-galaxy.com/en/products/gong-front-wing-supra-trail-atmo-oc16273",
+      "image_url": "https://cdn.shopify.com/s/files/1/0791/5975/5071/files/26-1500-FOIL-STABS-PRO_TEAM_SERIES-FRONT_WING-SUPRA_TRAIL-GONGFOIL-01_1ecf9e6a-e5bb-4b64-8d5b-9dc4f13b2fc1.jpg?v=1781174036",
+      "collection": "Front Wings",
+      "item_type": "front_wing",
+      "product_type": "second_life",
+      "tags": [
+        "main_collection:occasions-frontwing",
+        "xmas_day_8",
+        "xmas_day_9"
+      ],
+      "updated_at": "2026-12-15T02:17:01+01:00",
+      "variant_count": 1,
+      "variant_ids": [
+        "57842326503799"
+      ],
+      "variant_base": "Carbon HM",
+      "variant_sizes": [
+        "XL"
+      ],
+      "variant_colors": [
+        "Black"
+      ],
+      "is_new": true
+    },
+    {
+      "id": "product-15632920248695",
+      "title": "Wing Foil Board Zuma Wood 2X - WOOD 2X 6'9 Second Rate 16264",
+      "variant_title": "WOOD 2X / 6'9",
+      "price_eur": 479.0,
+      "compare_at_price_eur": 799.0,
+      "discount_percent": 40.1,
+      "available": true,
+      "url": "https://www.gong-galaxy.com/en/products/gong-wing-foil-board-zuma-wood-2x-26-sc16264",
+      "image_url": "https://cdn.shopify.com/s/files/1/0791/5975/5071/files/25-1500-WING_BOARD-2026-WOOD_2X-ZUMA-6_0-GONGWING-01_ca591828-b77c-4c53-bc67-e68e7a5e2bb7.png?v=1760730927",
+      "collection": "Rigid Wingboards",
+      "item_type": "rigid_board",
+      "product_type": "second_life",
+      "tags": [
+        "board_rigide",
+        "main_collection:occasions-planches-rigides-wingboard",
+        "OVERSIZE"
+      ],
+      "updated_at": "2026-12-15T02:17:00+01:00",
+      "variant_count": 1,
+      "variant_ids": [
+        "57842255757687"
+      ],
+      "variant_base": "WOOD 2X",
+      "variant_sizes": [
+        "6'9"
+      ],
+      "variant_colors": [],
+      "is_new": true
+    },
+    {
+      "id": "product-15633092280695",
+      "title": "Wing Droid Aramid - Aramid 5 m\u00b2 / Sky blue Second Hand 16303",
+      "variant_title": "Aramid / 5 m\u00b2 / Sky blue",
+      "price_eur": 499.0,
+      "compare_at_price_eur": 949.0,
+      "discount_percent": 47.4,
+      "available": true,
+      "url": "https://www.gong-galaxy.com/en/products/gong-wing-droid-aramid-5-oc16303",
+      "image_url": "https://cdn.shopify.com/s/files/1/0791/5975/5071/files/25-1500-WING-TEAM_SERIES-ARAMID-DROID-SKYBLUE-GONGWING-01_ed573895-6595-4e2d-9608-e25cdccbd145.jpg?v=1755687093",
+      "collection": "Wings",
+      "item_type": "wing",
+      "product_type": "second_life",
+      "tags": [
+        "crm_wingexpert",
+        "dropzone2026",
+        "great-deals-20",
+        "main_collection:occasions-wings",
+        "xmas_day_3",
+        "xmas_day_8"
+      ],
+      "updated_at": "2026-12-15T02:17:00+01:00",
+      "variant_count": 1,
+      "variant_ids": [
+        "57843120210295"
+      ],
+      "variant_base": "Aramid",
+      "variant_sizes": [
+        "5 m\u00b2"
+      ],
+      "variant_colors": [
+        "Sky blue"
+      ],
+      "is_new": true
+    },
+    {
+      "id": "product-15632916152695",
+      "title": "Wing Foil Board Mint FSP 2X - FSP 2X 4'10 Second Rate 16250",
+      "variant_title": "FSP 2X / 4'10",
+      "price_eur": 499.0,
+      "compare_at_price_eur": 799.0,
+      "discount_percent": 37.5,
+      "available": true,
+      "url": "https://www.gong-galaxy.com/en/products/gong-wing-foil-board-mint-fsp-2x-26-sc16250",
+      "image_url": "https://cdn.shopify.com/s/files/1/0791/5975/5071/files/25-1500-WING_BOARD-2026-FSP_2X-MINT-5_0-GONGWING-01_704cc282-c1cd-4a29-92d8-5b787b005946.png?v=1770289704",
+      "collection": "Rigid Wingboards",
+      "item_type": "rigid_board",
+      "product_type": "second_life",
+      "tags": [
+        "board_rigide",
+        "main_collection:occasions-planches-rigides-wingboard",
+        "OVERSIZE"
+      ],
+      "updated_at": "2026-12-15T02:17:00+01:00",
+      "variant_count": 1,
+      "variant_ids": [
+        "57842224136567"
+      ],
+      "variant_base": "FSP 2X",
+      "variant_sizes": [
+        "4'10"
+      ],
+      "variant_colors": [],
+      "is_new": true
+    },
+    {
+      "id": "product-15632916316535",
+      "title": "Wing Foil Board Lance WOOD 2X - WOOD 2X 5'7 / SKB SKY BLUE Second Choix 16254",
+      "variant_title": "WOOD 2X / 5'7 / SKB SKY BLUE",
+      "price_eur": 539.0,
+      "compare_at_price_eur": 699.0,
+      "discount_percent": 22.9,
+      "available": true,
+      "url": "https://www.gong-galaxy.com/en/products/gong-wing-foil-board-lance-wood-2x-27-sc16254",
+      "image_url": "https://cdn.shopify.com/s/files/1/0791/5975/5071/files/26-1500-WING_BOARD-2027-WOOD_2X-LANCE-5_8-GONGWING-01_c495a56a-9545-416d-97f0-cf98ef6d0c0c.jpg?v=1793011957",
+      "collection": "Rigid Wingboards",
+      "item_type": "rigid_board",
+      "product_type": "second_life",
+      "tags": [
+        "board_rigide",
+        "main_collection:occasions-planches-rigides-wingboard",
+        "OVERSIZE"
+      ],
+      "updated_at": "2026-12-15T02:17:00+01:00",
+      "variant_count": 1,
+      "variant_ids": [
+        "57842224562551"
+      ],
+      "variant_base": "WOOD 2X",
+      "variant_sizes": [
+        "5'7"
+      ],
+      "variant_colors": [
+        "SKB SKY BLUE"
+      ],
+      "is_new": true
+    },
+    {
+      "id": "product-15632915530103",
+      "title": "Wing Foil Board Mint FSP Pro - FSP PRO 4'10 Second Rate 16249",
+      "variant_title": "FSP PRO / 4'10",
+      "price_eur": 549.0,
+      "compare_at_price_eur": 949.0,
+      "discount_percent": 42.1,
+      "available": true,
+      "url": "https://www.gong-galaxy.com/en/products/gong-wing-foil-board-mint-fsp-pro-26-sc16249",
+      "image_url": "https://cdn.shopify.com/s/files/1/0791/5975/5071/files/25-1500-WING_BOARD-2026-FSP_PRO-MINT-4_10-GONGWING-01_f5b7db0d-762d-48c5-b7b3-7b7d7a519482.png?v=1789663892",
+      "collection": "Rigid Wingboards",
+      "item_type": "rigid_board",
+      "product_type": "second_life",
+      "tags": [
+        "board_rigide",
+        "gift26",
+        "main_collection:occasions-planches-rigides-wingboard",
+        "OVERSIZE",
+        "xmas_day_8"
+      ],
+      "updated_at": "2026-12-15T02:17:00+01:00",
+      "variant_count": 1,
+      "variant_ids": [
+        "57842222367095"
+      ],
+      "variant_base": "FSP PRO",
+      "variant_sizes": [
+        "4'10"
+      ],
+      "variant_colors": [],
+      "is_new": true
+    },
+    {
+      "id": "product-15632915136887",
+      "title": "Wing Foil Board Mint FSP Pro - FSP PRO 5'0 Second Rate 16248",
+      "variant_title": "FSP PRO / 5'0",
+      "price_eur": 559.0,
+      "compare_at_price_eur": 949.0,
+      "discount_percent": 41.1,
+      "available": true,
+      "url": "https://www.gong-galaxy.com/en/products/gong-wing-foil-board-mint-fsp-pro-26-sc16248",
+      "image_url": "https://cdn.shopify.com/s/files/1/0791/5975/5071/files/25-1500-WING_BOARD-2026-FSP_PRO-MINT-4_10-GONGWING-01_f5b7db0d-762d-48c5-b7b3-7b7d7a519482.png?v=1789663892",
+      "collection": "Rigid Wingboards",
+      "item_type": "rigid_board",
+      "product_type": "second_life",
+      "tags": [
+        "board_rigide",
+        "gift26",
+        "main_collection:occasions-planches-rigides-wingboard",
+        "OVERSIZE",
+        "xmas_day_8"
+      ],
+      "updated_at": "2026-12-15T02:17:00+01:00",
+      "variant_count": 1,
+      "variant_ids": [
+        "57842220663159"
+      ],
+      "variant_base": "FSP PRO",
+      "variant_sizes": [
+        "5'0"
+      ],
+      "variant_colors": [],
+      "is_new": true
+    },
+    {
+      "id": "product-15632914678135",
+      "title": "Wing Foil Board Cruzader Diamond FSP Pro - 7'1 Second Hand 16244",
+      "variant_title": "7'1",
+      "price_eur": 575.0,
+      "compare_at_price_eur": 1149.0,
+      "discount_percent": 50.0,
+      "available": true,
+      "url": "https://www.gong-galaxy.com/en/products/gong-wing-foil-board-cruzader-diamond-fsp-pro-oc16244",
+      "image_url": "https://cdn.shopify.com/s/files/1/0791/5975/5071/files/1500-T-24-WING_BOARDS-FSP_PRO-CRUZADER_DIAMOND-6_3-GONGWING-01_d798da02-cd21-4df8-96bf-52a6beb34143.png?v=1755677368",
+      "collection": "Rigid Wingboards",
+      "item_type": "rigid_board",
+      "product_type": "second_life",
+      "tags": [
+        "board_rigide",
+        "crm_wingexpert",
+        "dropzone2026",
+        "great-deals-30",
+        "main_collection:occasions-planches-rigides-wingboard",
+        "OVERSIZE",
+        "PIM"
+      ],
+      "updated_at": "2026-12-15T02:17:00+01:00",
+      "variant_count": 1,
+      "variant_ids": [
+        "57842219909495"
+      ],
+      "variant_base": "7'1",
+      "variant_sizes": [],
+      "variant_colors": [],
+      "is_new": true
+    },
+    {
+      "id": "product-15632916250999",
+      "title": "Wing Foil Board Zuma WOOD 2X - WOOD 2X 6'3 / SKB SKY BLUE Second Choix 16253",
+      "variant_title": "WOOD 2X / 6'3 / SKB SKY BLUE",
+      "price_eur": 579.0,
+      "compare_at_price_eur": 749.0,
+      "discount_percent": 22.7,
+      "available": true,
+      "url": "https://www.gong-galaxy.com/en/products/gong-wing-foil-board-zuma-wood-2x-27-sc16253",
+      "image_url": "https://cdn.shopify.com/s/files/1/0791/5975/5071/files/26-1500-WING_BOARD-2027-WOOD_2X-ZUMA-6_3-GONGWING-01_624be19c-90aa-4c86-9ab8-9b14dcbefcff.jpg?v=1793011693",
+      "collection": "Rigid Wingboards",
+      "item_type": "rigid_board",
+      "product_type": "second_life",
+      "tags": [
+        "board_rigide",
+        "main_collection:occasions-planches-rigides-wingboard",
+        "OVERSIZE"
+      ],
+      "updated_at": "2026-12-15T02:17:00+01:00",
+      "variant_count": 1,
+      "variant_ids": [
+        "57842224464247"
+      ],
+      "variant_base": "WOOD 2X",
+      "variant_sizes": [
+        "6'3"
+      ],
+      "variant_colors": [
+        "SKB SKY BLUE"
+      ],
+      "is_new": true
+    },
+    {
+      "id": "product-15632931422583",
+      "title": "Foil Carbon Mast HM 77 cm V3 - 19 mm Second Hand 16279",
+      "variant_title": "19 mm",
+      "price_eur": 589.0,
+      "compare_at_price_eur": 789.0,
+      "discount_percent": 25.3,
+      "available": true,
+      "url": "https://www.gong-galaxy.com/en/products/gong-foil-mast-77-hm-oc16279",
+      "image_url": "https://cdn.shopify.com/s/files/1/0791/5975/5071/files/1500-24-MASTS-HM-77_15-01.png?v=1721392238",
+      "collection": "Masts",
+      "item_type": "mast",
+      "product_type": "second_life",
+      "tags": [
+        "crm_surfoil",
+        "main_collection:occasions-mats",
+        "xmas_day_2",
+        "xmas_day_8"
+      ],
+      "updated_at": "2026-12-15T02:17:01+01:00",
+      "variant_count": 1,
+      "variant_ids": [
+        "57842333319543"
+      ],
+      "variant_base": "19 mm",
+      "variant_sizes": [],
+      "variant_colors": [],
+      "is_new": true
+    },
+    {
+      "id": "product-15632932405623",
+      "title": "Foil Carbon Mast HM 85 cm V3 - 14 mm Second Hand 16280",
+      "variant_title": "14 mm",
+      "price_eur": 589.0,
+      "compare_at_price_eur": 799.0,
+      "discount_percent": 26.3,
+      "available": true,
+      "url": "https://www.gong-galaxy.com/en/products/gong-foil-mast-85-hm-oc16280",
+      "image_url": "https://cdn.shopify.com/s/files/1/0791/5975/5071/files/1500-24-MASTS-HM-85_14-01_ba9b3a47-5ca4-4842-b0b7-c68c74b3c3b6.png?v=1759830728",
+      "collection": "Masts",
+      "item_type": "mast",
+      "product_type": "second_life",
+      "tags": [
+        "crm_wingexpert",
+        "main_collection:occasions-mats",
+        "xmas_day_2",
+        "xmas_day_8"
+      ],
+      "updated_at": "2026-12-15T02:17:01+01:00",
+      "variant_count": 1,
+      "variant_ids": [
+        "57842336825719"
+      ],
+      "variant_base": "14 mm",
+      "variant_sizes": [],
+      "variant_colors": [],
+      "is_new": true
+    },
+    {
+      "id": "product-15632932536695",
+      "title": "Foil Carbon Mast HM 85 cm V3 - 14 mm Second Hand 16281",
+      "variant_title": "14 mm",
+      "price_eur": 589.0,
+      "compare_at_price_eur": 799.0,
+      "discount_percent": 26.3,
+      "available": true,
+      "url": "https://www.gong-galaxy.com/en/products/gong-foil-mast-85-hm-oc16281",
+      "image_url": "https://cdn.shopify.com/s/files/1/0791/5975/5071/files/1500-24-MASTS-HM-85_14-01_ba9b3a47-5ca4-4842-b0b7-c68c74b3c3b6.png?v=1759830728",
+      "collection": "Masts",
+      "item_type": "mast",
+      "product_type": "second_life",
+      "tags": [
+        "crm_wingexpert",
+        "main_collection:occasions-mats",
+        "xmas_day_2",
+        "xmas_day_8"
+      ],
+      "updated_at": "2026-12-15T02:17:01+01:00",
+      "variant_count": 1,
+      "variant_ids": [
+        "57842337612151"
+      ],
+      "variant_base": "14 mm",
+      "variant_sizes": [],
+      "variant_colors": [],
+      "is_new": true
+    },
+    {
+      "id": "product-15632932897143",
+      "title": "Foil Carbon Mast HM 85 cm V3 - 14 mm Second Hand 16282",
+      "variant_title": "14 mm",
+      "price_eur": 589.0,
+      "compare_at_price_eur": 799.0,
+      "discount_percent": 26.3,
+      "available": true,
+      "url": "https://www.gong-galaxy.com/en/products/gong-foil-mast-85-hm-oc16282",
+      "image_url": "https://cdn.shopify.com/s/files/1/0791/5975/5071/files/1500-24-MASTS-HM-85_14-01_ba9b3a47-5ca4-4842-b0b7-c68c74b3c3b6.png?v=1759830728",
+      "collection": "Masts",
+      "item_type": "mast",
+      "product_type": "second_life",
+      "tags": [
+        "crm_wingexpert",
+        "main_collection:occasions-mats",
+        "xmas_day_2",
+        "xmas_day_8"
+      ],
+      "updated_at": "2026-12-15T02:17:01+01:00",
+      "variant_count": 1,
+      "variant_ids": [
+        "57842339021175"
+      ],
+      "variant_base": "14 mm",
+      "variant_sizes": [],
+      "variant_colors": [],
+      "is_new": true
+    },
+    {
+      "id": "product-15632933421431",
+      "title": "Foil Carbon Mast HM 85 cm V3 - 15 mm Second Hand 16283",
+      "variant_title": "15 mm",
+      "price_eur": 589.0,
+      "compare_at_price_eur": 799.0,
+      "discount_percent": 26.3,
+      "available": true,
+      "url": "https://www.gong-galaxy.com/en/products/gong-foil-mast-85-hm-oc16283",
+      "image_url": "https://cdn.shopify.com/s/files/1/0791/5975/5071/files/1500-24-MASTS-HM-85_14-01_ba9b3a47-5ca4-4842-b0b7-c68c74b3c3b6.png?v=1759830728",
+      "collection": "Masts",
+      "item_type": "mast",
+      "product_type": "second_life",
+      "tags": [
+        "crm_wingexpert",
+        "main_collection:occasions-mats",
+        "xmas_day_2",
+        "xmas_day_8"
+      ],
+      "updated_at": "2026-12-15T02:17:01+01:00",
+      "variant_count": 1,
+      "variant_ids": [
+        "57842344362359"
+      ],
+      "variant_base": "15 mm",
+      "variant_sizes": [],
+      "variant_colors": [],
+      "is_new": true
+    },
+    {
+      "id": "product-15632933650807",
+      "title": "Foil Carbon Mast HM 85 cm V3 - 15 mm Second Hand 16284",
+      "variant_title": "15 mm",
+      "price_eur": 589.0,
+      "compare_at_price_eur": 799.0,
+      "discount_percent": 26.3,
+      "available": true,
+      "url": "https://www.gong-galaxy.com/en/products/gong-foil-mast-85-hm-oc16284",
+      "image_url": "https://cdn.shopify.com/s/files/1/0791/5975/5071/files/1500-24-MASTS-HM-85_14-01_ba9b3a47-5ca4-4842-b0b7-c68c74b3c3b6.png?v=1759830728",
+      "collection": "Masts",
+      "item_type": "mast",
+      "product_type": "second_life",
+      "tags": [
+        "crm_wingexpert",
+        "main_collection:occasions-mats",
+        "xmas_day_2",
+        "xmas_day_8"
+      ],
+      "updated_at": "2026-12-15T02:17:01+01:00",
+      "variant_count": 1,
+      "variant_ids": [
+        "57842345574775"
+      ],
+      "variant_base": "15 mm",
+      "variant_sizes": [],
+      "variant_colors": [],
+      "is_new": true
+    },
+    {
+      "id": "product-15633091002743",
+      "title": "Wing Neutra Light - Team Series - Aramid Light 4 m\u00b2 / White Pink Second Hand 16298",
+      "variant_title": "Aramid Light / 4 m\u00b2 / White Pink",
+      "price_eur": 599.0,
+      "compare_at_price_eur": 809.0,
+      "discount_percent": 26.0,
+      "available": true,
+      "url": "https://www.gong-galaxy.com/en/products/gong-wing-neutra-light-26-oc16298",
+      "image_url": "https://cdn.shopify.com/s/files/1/0791/5975/5071/files/26-1500-WING-TEAM_SERIES-2026-LIGHT-ARAMID-NEUTRA-PINK-GONGWING-01_00eb9d74-6205-453a-9370-3aae25b25428.jpg?v=1778679064",
+      "collection": "Wings",
+      "item_type": "wing",
+      "product_type": "second_life",
+      "tags": [
+        "main_collection:occasions-wings",
+        "xmas_day_3",
+        "xmas_day_8"
+      ],
+      "updated_at": "2026-12-15T02:17:00+01:00",
+      "variant_count": 1,
+      "variant_ids": [
+        "57843103957367"
+      ],
+      "variant_base": "Aramid Light",
+      "variant_sizes": [
+        "4 m\u00b2"
+      ],
+      "variant_colors": [
+        "White Pink"
+      ],
+      "is_new": true
+    },
+    {
+      "id": "product-15633078452599",
+      "title": "Wing Droid Light - Team Series - Aramid Light 5 m\u00b2 / White Sky Blue Second Hand 16295",
+      "variant_title": "Aramid Light / 5 m\u00b2 / White Sky Blue",
+      "price_eur": 625.0,
+      "compare_at_price_eur": 889.0,
+      "discount_percent": 29.7,
+      "available": true,
+      "url": "https://www.gong-galaxy.com/en/products/gong-wing-droid-light-26-oc16295",
+      "image_url": "https://cdn.shopify.com/s/files/1/0791/5975/5071/files/26-1500-WING-TEAM_SERIES-2026-LIGHT-ARAMID-DROID-SKYBLUE-GONGWING-01_98854471-6895-45d5-b8a5-d1700e00d4c4.jpg?v=1778679943",
+      "collection": "Wings",
+      "item_type": "wing",
+      "product_type": "second_life",
+      "tags": [
+        "main_collection:occasions-wings",
+        "xmas_day_3",
+        "xmas_day_8"
+      ],
+      "updated_at": "2026-12-15T02:17:00+01:00",
+      "variant_count": 1,
+      "variant_ids": [
+        "57843059917175"
+      ],
+      "variant_base": "Aramid Light",
+      "variant_sizes": [
+        "5 m\u00b2"
+      ],
+      "variant_colors": [
+        "White Sky Blue"
+      ],
+      "is_new": true
+    },
+    {
+      "id": "product-15633078747511",
+      "title": "Wing Droid Light - Team Series - Aramid Light 4 m\u00b2 / White Sky Blue Second Hand 16296",
+      "variant_title": "Aramid Light / 4 m\u00b2 / White Sky Blue",
+      "price_eur": 629.0,
+      "compare_at_price_eur": 819.0,
+      "discount_percent": 23.2,
+      "available": true,
+      "url": "https://www.gong-galaxy.com/en/products/gong-wing-droid-light-26-oc16296",
+      "image_url": "https://cdn.shopify.com/s/files/1/0791/5975/5071/files/26-1500-WING-TEAM_SERIES-2026-LIGHT-ARAMID-DROID-SKYBLUE-GONGWING-01_98854471-6895-45d5-b8a5-d1700e00d4c4.jpg?v=1778679943",
+      "collection": "Wings",
+      "item_type": "wing",
+      "product_type": "second_life",
+      "tags": [
+        "main_collection:occasions-wings",
+        "xmas_day_3",
+        "xmas_day_8"
+      ],
+      "updated_at": "2026-12-15T02:17:00+01:00",
+      "variant_count": 1,
+      "variant_ids": [
+        "57843060506999"
+      ],
+      "variant_base": "Aramid Light",
+      "variant_sizes": [
+        "4 m\u00b2"
+      ],
+      "variant_colors": [
+        "White Sky Blue"
+      ],
+      "is_new": true
+    },
+    {
+      "id": "product-15632914809207",
+      "title": "Wing Foil Board Cruzader Diamond FSP Pro - FSP PRO 5'6 Second Rate 16245",
+      "variant_title": "FSP PRO / 5'6",
+      "price_eur": 649.0,
+      "compare_at_price_eur": 999.0,
+      "discount_percent": 35.0,
+      "available": true,
+      "url": "https://www.gong-galaxy.com/en/products/gong-wing-foil-board-cruzader-diamond-fsp-pro-26-sc16245",
+      "image_url": "https://cdn.shopify.com/s/files/1/0791/5975/5071/files/25-1500-WING_BOARD-2026-FSP_PRO-DIAMOND-5_6-GONGWING-01_c4425a44-c387-4489-837e-d11fc36e4d70.png?v=1757430943",
+      "collection": "Rigid Wingboards",
+      "item_type": "rigid_board",
+      "product_type": "second_life",
+      "tags": [
+        "board_rigide",
+        "main_collection:occasions-planches-rigides-wingboard",
+        "OVERSIZE",
+        "xmas_day_8"
+      ],
+      "updated_at": "2026-12-15T02:17:00+01:00",
+      "variant_count": 1,
+      "variant_ids": [
+        "57842220073335"
+      ],
+      "variant_base": "FSP PRO",
+      "variant_sizes": [
+        "5'6"
+      ],
+      "variant_colors": [],
+      "is_new": true
+    },
+    {
+      "id": "product-15633091133815",
+      "title": "Wing Droid Light - Team Series - Aramid Light 4,5 m\u00b2 / White Pink Second Hand 16299",
+      "variant_title": "Aramid Light / 4,5 m\u00b2 / White Pink",
+      "price_eur": 659.0,
+      "compare_at_price_eur": 849.0,
+      "discount_percent": 22.4,
+      "available": true,
+      "url": "https://www.gong-galaxy.com/en/products/gong-wing-droid-light-26-oc16299",
+      "image_url": "https://cdn.shopify.com/s/files/1/0791/5975/5071/files/26-1500-WING-TEAM_SERIES-2026-LIGHT-ARAMID-DROID-PINK-GONGWING-01_f6e0a3a4-4cc4-48c8-96db-043619358835.jpg?v=1778679946",
+      "collection": "Wings",
+      "item_type": "wing",
+      "product_type": "second_life",
+      "tags": [
+        "main_collection:occasions-wings",
+        "xmas_day_3",
+        "xmas_day_8"
+      ],
+      "updated_at": "2026-12-15T02:17:00+01:00",
+      "variant_count": 1,
+      "variant_ids": [
+        "57843113754999"
+      ],
+      "variant_base": "Aramid Light",
+      "variant_sizes": [
+        "4,5 m\u00b2"
+      ],
+      "variant_colors": [
+        "White Pink"
+      ],
+      "is_new": true
+    },
+    {
+      "id": "product-15632916185463",
+      "title": "Wing Foil Board Cruzader Point LW FSP Pro - FSP PRO 6'9 Second Rate 16251",
+      "variant_title": "FSP PRO / 6'9",
+      "price_eur": 679.0,
+      "compare_at_price_eur": 1149.0,
+      "discount_percent": 40.9,
+      "available": true,
+      "url": "https://www.gong-galaxy.com/en/products/gong-wing-foil-board-cruzader-point-lw-fsp-pro-26-sc16251",
+      "image_url": "https://cdn.shopify.com/s/files/1/0791/5975/5071/files/25-1500-WING_BOARD-2026-FSP_PRO-POINT_LW-6_0-GONGWING-01_8bd3dac5-5b49-4dfa-ab61-267385317d37.png?v=1789663888",
+      "collection": "Rigid Wingboards",
+      "item_type": "rigid_board",
+      "product_type": "second_life",
+      "tags": [
+        "board_rigide",
+        "gift26",
+        "main_collection:occasions-planches-rigides-wingboard",
+        "OVERSIZE",
+        "xmas_day_8"
+      ],
+      "updated_at": "2026-12-15T02:17:00+01:00",
+      "variant_count": 1,
+      "variant_ids": [
+        "57842224333175"
+      ],
+      "variant_base": "FSP PRO",
+      "variant_sizes": [
+        "6'9"
+      ],
+      "variant_colors": [],
+      "is_new": true
+    },
+    {
+      "id": "product-15633090937207",
+      "title": "Wing Droid Light - Team Series - Aramid Light 5,5 m\u00b2 / White Sky Blue Second Hand 16297",
+      "variant_title": "Aramid Light / 5,5 m\u00b2 / White Sky Blue",
+      "price_eur": 695.0,
+      "compare_at_price_eur": 929.0,
+      "discount_percent": 25.2,
+      "available": true,
+      "url": "https://www.gong-galaxy.com/en/products/gong-wing-droid-light-26-oc16297",
+      "image_url": "https://cdn.shopify.com/s/files/1/0791/5975/5071/files/26-1500-WING-TEAM_SERIES-2026-LIGHT-ARAMID-DROID-SKYBLUE-GONGWING-01_98854471-6895-45d5-b8a5-d1700e00d4c4.jpg?v=1778679943",
+      "collection": "Wings",
+      "item_type": "wing",
+      "product_type": "second_life",
+      "tags": [
+        "main_collection:occasions-wings",
+        "xmas_day_3",
+        "xmas_day_8"
+      ],
+      "updated_at": "2026-12-15T02:17:00+01:00",
+      "variant_count": 1,
+      "variant_ids": [
+        "57843103760759"
+      ],
+      "variant_base": "Aramid Light",
+      "variant_sizes": [
+        "5,5 m\u00b2"
+      ],
+      "variant_colors": [
+        "White Sky Blue"
+      ],
+      "is_new": true
+    },
+    {
+      "id": "product-15632916218231",
+      "title": "Wing Foil Board Cruzader Point LW FSP Pro - FSP PRO 6'3 / PINK Occasion 16252",
+      "variant_title": "FSP PRO / 6'3 / PINK",
+      "price_eur": 749.0,
+      "compare_at_price_eur": 1099.0,
+      "discount_percent": 31.8,
+      "available": true,
+      "url": "https://www.gong-galaxy.com/en/products/gong-wing-foil-board-cruzader-point-lw-fsp-pro-27-oc16252",
+      "image_url": "https://cdn.shopify.com/s/files/1/0791/5975/5071/files/26-1500-WING_BOARD-2027-FSP_PRO-CRUZADER_POINT_LW-6_3-GONGWING-01_87c8ec61-4de6-44e2-936e-4f63b787caf2.jpg?v=1792686720",
+      "collection": "Rigid Wingboards",
+      "item_type": "rigid_board",
+      "product_type": "second_life",
+      "tags": [
+        "board_rigide",
+        "main_collection:occasions-planches-rigides-wingboard",
+        "OVERSIZE",
+        "xmas_day_8"
+      ],
+      "updated_at": "2026-12-15T02:17:00+01:00",
+      "variant_count": 1,
+      "variant_ids": [
+        "57842224398711"
+      ],
+      "variant_base": "FSP PRO",
+      "variant_sizes": [
+        "6'3"
+      ],
+      "variant_colors": [
+        "PINK"
+      ],
+      "is_new": true
+    },
+    {
+      "id": "product-15632915104119",
+      "title": "Wing Foil Board Cruzader Point FSP Pro - FSP PRO 5'4 / PURPLE Second Choix 16247",
+      "variant_title": "FSP PRO / 5'4 / PURPLE",
+      "price_eur": 779.0,
+      "compare_at_price_eur": 1049.0,
+      "discount_percent": 25.7,
+      "available": true,
+      "url": "https://www.gong-galaxy.com/en/products/gong-wing-foil-board-cruzader-point-fsp-pro-27-sc16247",
+      "image_url": "https://cdn.shopify.com/s/files/1/0791/5975/5071/files/26-1500-WING_BOARD-2027-FSP_PRO-CRUZADER_POINT-5_4-GONGWING-01_8aedb04d-f7bc-4fba-9a2d-6ed950761e5e.jpg?v=1792686720",
+      "collection": "Rigid Wingboards",
+      "item_type": "rigid_board",
+      "product_type": "second_life",
+      "tags": [
+        "board_rigide",
+        "main_collection:occasions-planches-rigides-wingboard",
+        "OVERSIZE",
+        "xmas_day_8"
+      ],
+      "updated_at": "2026-12-15T02:17:00+01:00",
+      "variant_count": 1,
+      "variant_ids": [
+        "57842220597623"
+      ],
+      "variant_base": "FSP PRO",
+      "variant_sizes": [
+        "5'4"
+      ],
+      "variant_colors": [
+        "PURPLE"
+      ],
+      "is_new": true
+    },
+    {
+      "id": "product-15633091887479",
+      "title": "Wing Droid SP Aramid CZ - Second Choix - Aramid CZ 7,5 m\u00b2 / Pink Second Hand 16300",
+      "variant_title": "Aramid CZ / 7,5 m\u00b2 / Pink",
+      "price_eur": 839.0,
+      "compare_at_price_eur": 1489.0,
+      "discount_percent": 43.7,
+      "available": true,
+      "url": "https://www.gong-galaxy.com/en/products/gong-wing-droid-sp-aramid-cz-26nhnb-sc-oc16300",
+      "image_url": "https://cdn.shopify.com/s/files/1/0791/5975/5071/files/25-1500-WING-PRO_TEAM_SERIES-2026-DROID_SP-4_5-PINK-GONGWING-NHNB-01_142652e0-c5cb-4f4d-8947-893ebdb3b9cf.png?v=1780579455",
+      "collection": "Wings",
+      "item_type": "wing",
+      "product_type": "second_life",
+      "tags": [
+        "gift26",
+        "main_collection:occasions-wings",
+        "xmas_day_8"
+      ],
+      "updated_at": "2026-12-15T02:17:00+01:00",
+      "variant_count": 1,
+      "variant_ids": [
+        "57843119063415"
+      ],
+      "variant_base": "Aramid CZ",
+      "variant_sizes": [
+        "7,5 m\u00b2"
+      ],
+      "variant_colors": [
+        "Pink"
+      ],
+      "is_new": true
+    },
+    {
+      "id": "product-15632914973047",
+      "title": "Wing Foil Board Cruzader Squash FSP Pro - FSP PRO 5'7 / SKB SKY BLUE Second Choix 16246",
+      "variant_title": "FSP PRO / 5'7 / SKB SKY BLUE",
+      "price_eur": 839.0,
+      "compare_at_price_eur": 1079.0,
+      "discount_percent": 22.2,
+      "available": true,
+      "url": "https://www.gong-galaxy.com/en/products/gong-wing-foil-board-cruzader-squash-fsp-pro-27-sc16246",
+      "image_url": "https://cdn.shopify.com/s/files/1/0791/5975/5071/files/26-1500-WING_BOARD-2027-FSP_PRO-CRUZADER_SQUASH-5_3-GONGWING-01_da5798b8-c5ed-454c-91a1-84c86edfec37.jpg?v=1792686722",
+      "collection": "Rigid Wingboards",
+      "item_type": "rigid_board",
+      "product_type": "second_life",
+      "tags": [
+        "board_rigide",
+        "main_collection:occasions-planches-rigides-wingboard",
+        "OVERSIZE",
+        "xmas_day_8"
+      ],
+      "updated_at": "2026-12-15T02:17:00+01:00",
+      "variant_count": 1,
+      "variant_ids": [
+        "57842220269943"
+      ],
+      "variant_base": "FSP PRO",
+      "variant_sizes": [
+        "5'7"
+      ],
+      "variant_colors": [
+        "SKB SKY BLUE"
+      ],
+      "is_new": true
+    },
     {
       "id": "product-15569313562999",
       "title": "Foil Stab Ypra Race V3 - Carbon HM 120 cm\u00b2 Second Hand 15248",
@@ -22,7 +1388,7 @@
         "crm_wingexpert",
         "main_collection:occasions-stabs"
       ],
-      "updated_at": "2026-12-13T22:13:59+01:00",
+      "updated_at": "2026-12-15T02:17:01+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57519860908407"
@@ -51,7 +1417,7 @@
         "crm_wingexpert",
         "main_collection:occasions-stabs"
       ],
-      "updated_at": "2026-12-13T22:13:59+01:00",
+      "updated_at": "2026-12-15T02:17:01+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57519938732407"
@@ -80,7 +1446,7 @@
         "crm_wingexpert",
         "main_collection:occasions-stabs"
       ],
-      "updated_at": "2026-12-13T22:13:59+01:00",
+      "updated_at": "2026-12-15T02:17:01+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57519945974135"
@@ -108,7 +1474,7 @@
       "tags": [
         "main_collection:occasions-fuselages"
       ],
-      "updated_at": "2026-12-13T22:13:59+01:00",
+      "updated_at": "2026-12-15T02:17:02+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57675645092215"
@@ -140,7 +1506,7 @@
         "gift26",
         "main_collection:occasions-stabs"
       ],
-      "updated_at": "2026-12-13T22:13:59+01:00",
+      "updated_at": "2026-12-15T02:17:01+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57763320725879"
@@ -166,7 +1532,7 @@
       "tags": [
         "main_collection:occasions-stabs"
       ],
-      "updated_at": "2026-12-13T22:13:59+01:00",
+      "updated_at": "2026-12-15T02:17:01+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57676985467255"
@@ -196,7 +1562,7 @@
       "tags": [
         "main_collection:occasions-stabs"
       ],
-      "updated_at": "2026-12-13T22:13:59+01:00",
+      "updated_at": "2026-12-15T02:17:01+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57676990742903"
@@ -227,7 +1593,7 @@
         "crm_wingexpert",
         "main_collection:occasions-fuselages"
       ],
-      "updated_at": "2026-12-13T22:13:59+01:00",
+      "updated_at": "2026-12-15T02:17:02+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57519844426103"
@@ -254,7 +1620,7 @@
         "crm_wingexpert",
         "main_collection:occasions-fuselages"
       ],
-      "updated_at": "2026-12-13T22:13:59+01:00",
+      "updated_at": "2026-12-15T02:17:02+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57519831843191"
@@ -281,7 +1647,7 @@
         "crm_wingexpert",
         "main_collection:occasions-frontwing"
       ],
-      "updated_at": "2026-12-13T22:13:58+01:00",
+      "updated_at": "2026-12-15T02:17:01+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57517158170999"
@@ -308,7 +1674,7 @@
         "crm_wingexpert",
         "main_collection:occasions-frontwing"
       ],
-      "updated_at": "2026-12-13T22:13:58+01:00",
+      "updated_at": "2026-12-15T02:17:01+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57519586476407"
@@ -335,7 +1701,7 @@
         "crm_wingexpert",
         "main_collection:occasions-frontwing"
       ],
-      "updated_at": "2026-12-13T22:13:58+01:00",
+      "updated_at": "2026-12-15T02:17:01+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57673247261047"
@@ -362,7 +1728,7 @@
         "crm_wingexpert",
         "main_collection:occasions-frontwing"
       ],
-      "updated_at": "2026-12-13T22:13:58+01:00",
+      "updated_at": "2026-12-15T02:17:01+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57676906758519"
@@ -388,7 +1754,7 @@
       "tags": [
         "main_collection:occasions-fuselages"
       ],
-      "updated_at": "2026-12-13T22:13:59+01:00",
+      "updated_at": "2026-12-15T02:17:02+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57817249907063"
@@ -418,7 +1784,7 @@
       "tags": [
         "main_collection:occasions-fuselages"
       ],
-      "updated_at": "2026-12-13T22:13:59+01:00",
+      "updated_at": "2026-12-15T02:17:02+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57817243484535"
@@ -448,7 +1814,7 @@
       "tags": [
         "main_collection:occasions-fuselages"
       ],
-      "updated_at": "2026-12-13T22:13:59+01:00",
+      "updated_at": "2026-12-15T02:17:02+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57817243320695"
@@ -478,7 +1844,7 @@
       "tags": [
         "main_collection:occasions-frontwing"
       ],
-      "updated_at": "2026-12-13T22:13:58+01:00",
+      "updated_at": "2026-12-15T02:17:01+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57676904890743"
@@ -504,7 +1870,7 @@
       "tags": [
         "main_collection:occasions-frontwing"
       ],
-      "updated_at": "2026-12-13T22:13:58+01:00",
+      "updated_at": "2026-12-15T02:17:01+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57676905120119"
@@ -534,7 +1900,7 @@
       "tags": [
         "main_collection:occasions-frontwing"
       ],
-      "updated_at": "2026-12-13T22:13:58+01:00",
+      "updated_at": "2026-12-15T02:17:01+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57673245491575"
@@ -564,7 +1930,7 @@
       "tags": [
         "main_collection:occasions-frontwing"
       ],
-      "updated_at": "2026-12-13T22:13:58+01:00",
+      "updated_at": "2026-12-15T02:17:01+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57673236185463"
@@ -595,7 +1961,7 @@
         "crm_wingexpert",
         "main_collection:occasions-frontwing"
       ],
-      "updated_at": "2026-12-13T22:13:58+01:00",
+      "updated_at": "2026-12-15T02:17:01+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57517123928439"
@@ -625,7 +1991,7 @@
       "tags": [
         "main_collection:occasions-frontwing"
       ],
-      "updated_at": "2026-12-13T22:13:58+01:00",
+      "updated_at": "2026-12-15T02:17:01+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57545074213239"
@@ -655,7 +2021,7 @@
       "tags": [
         "main_collection:occasions-frontwing"
       ],
-      "updated_at": "2026-12-13T22:13:58+01:00",
+      "updated_at": "2026-12-15T02:17:01+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57793875345783"
@@ -686,7 +2052,7 @@
         "crm_wingexpert",
         "main_collection:occasions-frontwing"
       ],
-      "updated_at": "2026-12-13T22:13:58+01:00",
+      "updated_at": "2026-12-15T02:17:01+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57519807005047"
@@ -717,7 +2083,7 @@
         "crm_wingintermediaire",
         "main_collection:occasions-wings"
       ],
-      "updated_at": "2026-12-13T22:13:58+01:00",
+      "updated_at": "2026-12-15T02:17:00+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57813010121079"
@@ -748,7 +2114,7 @@
         "main_collection:occasions-wings",
         "YGroup_wing-plus"
       ],
-      "updated_at": "2026-12-13T22:13:58+01:00",
+      "updated_at": "2026-12-15T02:17:00+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57780715159927"
@@ -783,7 +2149,7 @@
         "main_collection:occasions-planche-surffoil",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-13T22:14:00+01:00",
+      "updated_at": "2026-12-15T02:17:02+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57715138199927"
@@ -809,7 +2175,7 @@
       "tags": [
         "main_collection:occasions-planches-gonflables-wingboard"
       ],
-      "updated_at": "2026-12-13T22:14:00+01:00",
+      "updated_at": "2026-12-15T02:17:03+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57666786361719"
@@ -839,7 +2205,7 @@
         "main_collection:occasions-planches-rigides-wingboard",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-13T22:13:58+01:00",
+      "updated_at": "2026-12-15T02:17:00+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57740410552695"
@@ -871,7 +2237,7 @@
         "main_collection:occasions-planche-surffoil",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-13T22:14:00+01:00",
+      "updated_at": "2026-12-15T02:17:02+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57511896875383"
@@ -901,7 +2267,7 @@
       "tags": [
         "main_collection:occasions-planches-gonflables-wingboard"
       ],
-      "updated_at": "2026-12-13T22:14:00+01:00",
+      "updated_at": "2026-12-15T02:17:03+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57820970254711"
@@ -927,7 +2293,7 @@
       "tags": [
         "main_collection:occasions-wings"
       ],
-      "updated_at": "2026-12-13T22:13:58+01:00",
+      "updated_at": "2026-12-15T02:17:00+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57763352183159"
@@ -961,7 +2327,7 @@
         "main_collection:occasions-planches-rigides-wingboard",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-13T22:13:58+01:00",
+      "updated_at": "2026-12-15T02:17:00+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57711520448887"
@@ -993,7 +2359,7 @@
         "xmas_day_3",
         "xmas_day_8"
       ],
-      "updated_at": "2026-12-13T22:13:58+01:00",
+      "updated_at": "2026-12-15T02:17:00+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57824741523831"
@@ -1025,7 +2391,7 @@
         "main_collection:occasions-planche-surffoil",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-13T22:14:00+01:00",
+      "updated_at": "2026-12-15T02:17:02+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57486758871415"
@@ -1057,7 +2423,7 @@
         "main_collection:occasions-planches-rigides-wingboard",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-13T22:13:58+01:00",
+      "updated_at": "2026-12-15T02:17:00+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57712311075191"
@@ -1087,7 +2453,7 @@
         "main_collection:occasions-planches-rigides-wingboard",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-13T22:13:58+01:00",
+      "updated_at": "2026-12-15T02:17:00+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57712359899511"
@@ -1117,7 +2483,7 @@
         "main_collection:occasions-planches-rigides-wingboard",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-13T22:13:58+01:00",
+      "updated_at": "2026-12-15T02:17:00+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57712499622263"
@@ -1147,7 +2513,7 @@
         "main_collection:occasions-planches-rigides-wingboard",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-13T22:13:58+01:00",
+      "updated_at": "2026-12-15T02:17:00+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57712552968567"
@@ -1177,7 +2543,7 @@
         "main_collection:occasions-planches-rigides-wingboard",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-13T22:13:58+01:00",
+      "updated_at": "2026-12-15T02:17:00+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57740408291703"
@@ -1207,7 +2573,7 @@
         "main_collection:occasions-planches-rigides-wingboard",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-13T22:13:58+01:00",
+      "updated_at": "2026-12-15T02:17:00+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57715183518071"
@@ -1238,7 +2604,7 @@
         "main_collection:occasions-planches-rigides-wingboard",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-13T22:13:58+01:00",
+      "updated_at": "2026-12-15T02:17:00+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57803075387767"
@@ -1268,7 +2634,7 @@
         "great-deals-20",
         "main_collection:occasions-mats"
       ],
-      "updated_at": "2026-12-13T22:13:59+01:00",
+      "updated_at": "2026-12-15T02:17:01+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57754844922231"
@@ -1296,7 +2662,7 @@
         "main_collection:occasions-planches-rigides-wingboard",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-13T22:13:58+01:00",
+      "updated_at": "2026-12-15T02:17:00+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57712480256375"
@@ -1326,7 +2692,7 @@
         "main_collection:occasions-planches-rigides-wingboard",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-13T22:13:58+01:00",
+      "updated_at": "2026-12-15T02:17:00+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57489028874615"
@@ -1358,7 +2724,7 @@
         "LONGSIZE",
         "main_collection:occasions-wings"
       ],
-      "updated_at": "2026-12-13T22:13:58+01:00",
+      "updated_at": "2026-12-15T02:17:00+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57411785818487"
@@ -1390,7 +2756,7 @@
         "main_collection:occasions-planche-surffoil",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-13T22:14:00+01:00",
+      "updated_at": "2026-12-15T02:17:02+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57318942376311"
@@ -1422,7 +2788,7 @@
         "main_collection:occasions-planche-surffoil",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-13T22:14:00+01:00",
+      "updated_at": "2026-12-15T02:17:02+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57803081548151"
@@ -1434,39 +2800,6 @@
       "variant_colors": [
         "Black"
       ],
-      "is_new": false
-    },
-    {
-      "id": "product-15622782648695",
-      "title": "Wing Foil Board Cruzader Point LW FSP Pro - 6'0 Grey Second Hand 16155",
-      "variant_title": "6'0 / Grey",
-      "price_eur": 575.0,
-      "compare_at_price_eur": 1149.0,
-      "discount_percent": 50.0,
-      "available": true,
-      "url": "https://www.gong-galaxy.com/en/products/gong-wing-foil-board-cruzader-point-lw-fsp-pro-5-oc16155",
-      "image_url": "https://cdn.shopify.com/s/files/1/0791/5975/5071/files/1500-T-25-WING-WING_BOARD-FSP_PRO-CRUZADER_POINT_LW-6_0-GONGWING-01_64173259-de90-431c-8634-cd3ea209538d.png?v=1755179558",
-      "collection": "Rigid Wingboards",
-      "item_type": "rigid_board",
-      "product_type": "second_life",
-      "tags": [
-        "board_rigide",
-        "crm_wingexpert",
-        "dropzone2026",
-        "great-deals-30",
-        "main_collection:occasions-planches-rigides-wingboard",
-        "OVERSIZE"
-      ],
-      "updated_at": "2026-12-13T22:13:58+01:00",
-      "variant_count": 1,
-      "variant_ids": [
-        "57803065262455"
-      ],
-      "variant_base": "6'0",
-      "variant_sizes": [
-        "Grey"
-      ],
-      "variant_colors": [],
       "is_new": false
     },
     {
@@ -1487,7 +2820,7 @@
         "main_collection:occasions-planche-supfoil",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-13T22:14:00+01:00",
+      "updated_at": "2026-12-15T02:17:02+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57803062870391"
@@ -1517,7 +2850,7 @@
         "great-deals-40",
         "main_collection:occasions-planche-supfoil"
       ],
-      "updated_at": "2026-12-13T22:14:00+01:00",
+      "updated_at": "2026-12-15T02:17:02+01:00",
       "variant_count": 1,
       "variant_ids": [
         "55982174372215"
@@ -1543,7 +2876,7 @@
       "tags": [
         "main_collection:occasions-wings"
       ],
-      "updated_at": "2026-12-13T22:13:58+01:00",
+      "updated_at": "2026-12-15T02:17:00+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57800620507511"
@@ -1575,7 +2908,7 @@
         "main_collection:occasions-planches-rigides-wingboard",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-13T22:13:58+01:00",
+      "updated_at": "2026-12-15T02:17:00+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57786915422583"
@@ -1603,7 +2936,7 @@
       "tags": [
         "main_collection:occasions-wings"
       ],
-      "updated_at": "2026-12-13T22:13:58+01:00",
+      "updated_at": "2026-12-15T02:17:00+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57800615330167"
@@ -1633,7 +2966,7 @@
       "tags": [
         "main_collection:occasions-wings"
       ],
-      "updated_at": "2026-12-13T22:13:58+01:00",
+      "updated_at": "2026-12-15T02:17:00+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57800619196791"
@@ -1645,36 +2978,6 @@
       "variant_colors": [
         "White Sky Blue"
       ],
-      "is_new": false
-    },
-    {
-      "id": "product-15611651096951",
-      "title": "Wing Foil Board Cruzader Diamond FSP Pro - FSP PRO 5'4 \"2027 Blue Skin\" Second Rate 15981",
-      "variant_title": "FSP PRO / 5'4",
-      "price_eur": 649.0,
-      "compare_at_price_eur": 999.0,
-      "discount_percent": 35.0,
-      "available": true,
-      "url": "https://www.gong-galaxy.com/en/products/gong-wing-foil-board-cruzader-diamond-fsp-pro-26-sc15981",
-      "image_url": "https://cdn.shopify.com/s/files/1/0791/5975/5071/files/25-1500-WING_BOARD-2026-FSP_PRO-DIAMOND-5_6-GONGWING-01_aee01b6a-6e50-4b06-a34d-031816ec7e6d.png?v=1793900067",
-      "collection": "Rigid Wingboards",
-      "item_type": "rigid_board",
-      "product_type": "second_life",
-      "tags": [
-        "board_rigide",
-        "main_collection:occasions-planches-rigides-wingboard",
-        "OVERSIZE"
-      ],
-      "updated_at": "2026-12-13T22:13:58+01:00",
-      "variant_count": 1,
-      "variant_ids": [
-        "57764024484215"
-      ],
-      "variant_base": "FSP PRO",
-      "variant_sizes": [
-        "5'4"
-      ],
-      "variant_colors": [],
       "is_new": false
     },
     {
@@ -1695,7 +2998,7 @@
         "main_collection:occasions-planche-supfoil",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-13T22:14:00+01:00",
+      "updated_at": "2026-12-15T02:17:02+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57632539443575"
@@ -1726,7 +3029,7 @@
         "gift26",
         "main_collection:occasions-wings"
       ],
-      "updated_at": "2026-12-13T22:13:58+01:00",
+      "updated_at": "2026-12-15T02:17:00+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57763338223991"
@@ -1758,7 +3061,7 @@
         "main_collection:occasions-planches-rigides-wingboard",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-13T22:13:58+01:00",
+      "updated_at": "2026-12-15T02:17:00+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57787213185399"
@@ -1788,7 +3091,7 @@
         "main_collection:occasions-planche-supfoil",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-13T22:14:00+01:00",
+      "updated_at": "2026-12-15T02:17:02+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57803063951735"
@@ -1820,7 +3123,7 @@
         "main_collection:occasions-planche-supfoil",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-13T22:14:00+01:00",
+      "updated_at": "2026-12-15T02:17:02+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57803093999991"
@@ -1851,7 +3154,7 @@
         "gift26",
         "main_collection:occasions-wings"
       ],
-      "updated_at": "2026-12-13T22:13:58+01:00",
+      "updated_at": "2026-12-15T02:17:00+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57763334914423"
@@ -1882,7 +3185,7 @@
         "gift26",
         "main_collection:occasions-wings"
       ],
-      "updated_at": "2026-12-13T22:13:58+01:00",
+      "updated_at": "2026-12-15T02:17:00+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57800607629687"
@@ -1914,7 +3217,7 @@
         "main_collection:occasions-planche-supfoil",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-13T22:14:00+01:00",
+      "updated_at": "2026-12-15T02:17:02+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57448393245047"
@@ -1942,7 +3245,7 @@
         "main_collection:occasions-planches-rigides-wingboard",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-13T22:13:58+01:00",
+      "updated_at": "2026-12-15T02:17:00+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57803093377399"
@@ -1974,7 +3277,7 @@
         "main_collection:occasions-planche-supfoil",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-13T22:14:00+01:00",
+      "updated_at": "2026-12-15T02:17:02+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57787151876471"
@@ -2006,7 +3309,7 @@
         "main_collection:occasions-mats",
         "xmas_day_8"
       ],
-      "updated_at": "2026-12-13T22:13:59+01:00",
+      "updated_at": "2026-12-15T02:17:01+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57817250169207"
@@ -2035,7 +3338,7 @@
         "main_collection:wing-foil-wings",
         "xmas_day_8"
       ],
-      "updated_at": "2026-12-13T22:13:58+01:00",
+      "updated_at": "2026-12-15T02:17:00+01:00",
       "variant_count": 8,
       "variant_ids": [
         "57148638953847",
@@ -2079,7 +3382,7 @@
       "tags": [
         "main_collection:occasions-wings"
       ],
-      "updated_at": "2026-12-13T22:13:58+01:00",
+      "updated_at": "2026-12-15T02:17:00+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57352568963447"
@@ -2111,7 +3414,7 @@
         "main_collection:occasions-wings",
         "xmas_day_8"
       ],
-      "updated_at": "2026-12-13T22:13:58+01:00",
+      "updated_at": "2026-12-15T02:17:00+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57813006319991"
@@ -2142,7 +3445,7 @@
         "crm_wingexpert",
         "main_collection:occasions-mats"
       ],
-      "updated_at": "2026-12-13T22:13:59+01:00",
+      "updated_at": "2026-12-15T02:17:01+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57754840662391"
@@ -2174,7 +3477,7 @@
         "main_collection:wing-foil-wings",
         "xmas_day_8"
       ],
-      "updated_at": "2026-12-13T22:13:58+01:00",
+      "updated_at": "2026-12-15T02:17:00+01:00",
       "variant_count": 11,
       "variant_ids": [
         "54893623312759",

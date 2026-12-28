@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-27T12:57:54.512218+00:00",
+  "generated_at": "2026-12-28T16:09:08.648902+00:00",
   "source": "gong-galaxy",
-  "total_items": 82,
+  "total_items": 72,
   "interests": [],
   "new_items": 0,
   "items": [
@@ -22,7 +22,7 @@
         "main_collection:occasions-fuselages",
         "occasion"
       ],
-      "updated_at": "2026-12-27T13:57:53+01:00",
+      "updated_at": "2026-12-28T17:09:07+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57842310087031"
@@ -51,7 +51,7 @@
         "main_collection:occasions-fuselages",
         "occasion"
       ],
-      "updated_at": "2026-12-27T13:57:53+01:00",
+      "updated_at": "2026-12-28T17:09:07+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57675645092215"
@@ -82,7 +82,7 @@
         "main_collection:occasions-stabs",
         "occasion"
       ],
-      "updated_at": "2026-12-27T13:57:52+01:00",
+      "updated_at": "2026-12-28T17:09:07+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57842314510711"
@@ -92,38 +92,6 @@
         "M"
       ],
       "variant_colors": [],
-      "is_new": false
-    },
-    {
-      "id": "product-15634111332727",
-      "title": "Wing foil Board Inflatable HIPE First - 5'0 Blue / White Second Hand 16368",
-      "variant_title": "5'0 / Blue / White",
-      "price_eur": 115.0,
-      "compare_at_price_eur": 299.0,
-      "discount_percent": 61.5,
-      "available": true,
-      "url": "https://www.gong-galaxy.com/en/products/gong-wing-foil-board-inflatable-hipe-first-oc16368",
-      "image_url": "https://cdn.shopify.com/s/files/1/0791/5975/5071/files/1500-24-WING_BOARD-HIPE-FIRST-5_11-GONGWING-01_fc11936d-fcd7-4c32-8ec0-65eafda56f98.png?v=1753776230",
-      "collection": "Inflatable Wing Boards",
-      "item_type": "inflatable_wing_board",
-      "product_type": "second_life",
-      "tags": [
-        "crm_wingdebutant",
-        "main_collection:occasions-planches-gonflables-wingboard",
-        "occasion"
-      ],
-      "updated_at": "2026-12-27T13:57:54+01:00",
-      "variant_count": 1,
-      "variant_ids": [
-        "57847475372407"
-      ],
-      "variant_base": "5'0",
-      "variant_sizes": [
-        "Blue"
-      ],
-      "variant_colors": [
-        "White"
-      ],
       "is_new": false
     },
     {
@@ -143,7 +111,7 @@
         "main_collection:occasions-stabs",
         "occasion"
       ],
-      "updated_at": "2026-12-27T13:57:52+01:00",
+      "updated_at": "2026-12-28T17:09:07+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57842398953847"
@@ -172,7 +140,7 @@
         "main_collection:occasions-stabs",
         "occasion"
       ],
-      "updated_at": "2026-12-27T13:57:52+01:00",
+      "updated_at": "2026-12-28T17:09:07+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57868819693943"
@@ -204,7 +172,7 @@
         "main_collection:occasions-planches-gonflables-wingboard",
         "occasion"
       ],
-      "updated_at": "2026-12-27T13:57:54+01:00",
+      "updated_at": "2026-12-28T17:09:08+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57847476060535"
@@ -235,7 +203,7 @@
         "main_collection:occasions-stabs",
         "occasion"
       ],
-      "updated_at": "2026-12-27T13:57:52+01:00",
+      "updated_at": "2026-12-28T17:09:07+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57676990742903"
@@ -267,7 +235,7 @@
         "main_collection:occasions-fuselages",
         "occasion"
       ],
-      "updated_at": "2026-12-27T13:57:53+01:00",
+      "updated_at": "2026-12-28T17:09:07+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57868823888247"
@@ -298,7 +266,7 @@
         "main_collection:occasions-fuselages",
         "occasion"
       ],
-      "updated_at": "2026-12-27T13:57:53+01:00",
+      "updated_at": "2026-12-28T17:09:07+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57868820545911"
@@ -326,7 +294,7 @@
         "main_collection:occasions-fuselages",
         "occasion"
       ],
-      "updated_at": "2026-12-27T13:57:53+01:00",
+      "updated_at": "2026-12-28T17:09:07+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57519831843191"
@@ -354,7 +322,7 @@
         "main_collection:occasions-planches-gonflables-wingboard",
         "occasion"
       ],
-      "updated_at": "2026-12-27T13:57:54+01:00",
+      "updated_at": "2026-12-28T17:09:08+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57847475601783"
@@ -385,7 +353,7 @@
         "main_collection:occasions-planches-gonflables-wingboard",
         "occasion"
       ],
-      "updated_at": "2026-12-27T13:57:54+01:00",
+      "updated_at": "2026-12-28T17:09:08+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57847728308599"
@@ -413,7 +381,7 @@
         "main_collection:occasions-planches-gonflables-wingboard",
         "occasion"
       ],
-      "updated_at": "2026-12-27T13:57:54+01:00",
+      "updated_at": "2026-12-28T17:09:08+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57847901127031"
@@ -445,7 +413,7 @@
         "main_collection:occasions-planches-gonflables-wingboard",
         "occasion"
       ],
-      "updated_at": "2026-12-27T13:57:54+01:00",
+      "updated_at": "2026-12-28T17:09:08+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57847903093111"
@@ -477,7 +445,7 @@
         "main_collection:occasions-planches-gonflables-wingboard",
         "occasion"
       ],
-      "updated_at": "2026-12-27T13:57:54+01:00",
+      "updated_at": "2026-12-28T17:09:08+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57847475470711"
@@ -509,7 +477,7 @@
         "main_collection:occasions-planches-gonflables-wingboard",
         "occasion"
       ],
-      "updated_at": "2026-12-27T13:57:54+01:00",
+      "updated_at": "2026-12-28T17:09:08+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57847753310583"
@@ -541,7 +509,7 @@
         "main_collection:occasions-planches-gonflables-wingboard",
         "occasion"
       ],
-      "updated_at": "2026-12-27T13:57:54+01:00",
+      "updated_at": "2026-12-28T17:09:08+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57847754293623"
@@ -573,7 +541,7 @@
         "main_collection:occasions-planches-gonflables-wingboard",
         "occasion"
       ],
-      "updated_at": "2026-12-27T13:57:54+01:00",
+      "updated_at": "2026-12-28T17:09:08+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57847773004151"
@@ -604,7 +572,7 @@
         "main_collection:occasions-fuselages",
         "occasion"
       ],
-      "updated_at": "2026-12-27T13:57:53+01:00",
+      "updated_at": "2026-12-28T17:09:07+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57868837388663"
@@ -635,7 +603,7 @@
         "main_collection:occasions-fuselages",
         "occasion"
       ],
-      "updated_at": "2026-12-27T13:57:53+01:00",
+      "updated_at": "2026-12-28T17:09:07+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57845357576567"
@@ -666,7 +634,7 @@
         "main_collection:occasions-fuselages",
         "occasion"
       ],
-      "updated_at": "2026-12-27T13:57:53+01:00",
+      "updated_at": "2026-12-28T17:09:07+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57817249907063"
@@ -697,7 +665,7 @@
         "main_collection:occasions-fuselages",
         "occasion"
       ],
-      "updated_at": "2026-12-27T13:57:53+01:00",
+      "updated_at": "2026-12-28T17:09:07+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57817243484535"
@@ -731,7 +699,7 @@
         "main_collection:occasions-planches-gonflables-wingboard",
         "occasion"
       ],
-      "updated_at": "2026-12-27T13:57:54+01:00",
+      "updated_at": "2026-12-28T17:09:08+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57848079090039"
@@ -763,7 +731,7 @@
         "main_collection:occasions-planches-gonflables-wingboard",
         "occasion"
       ],
-      "updated_at": "2026-12-27T13:57:54+01:00",
+      "updated_at": "2026-12-28T17:09:08+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57847776215415"
@@ -772,34 +740,6 @@
       "variant_sizes": [
         "BLUE"
       ],
-      "variant_colors": [],
-      "is_new": false
-    },
-    {
-      "id": "product-15592093450615",
-      "title": "Foil Front Wing Fluid H V3 - 3XS Second Hand 15683",
-      "variant_title": "3XS",
-      "price_eur": 179.0,
-      "compare_at_price_eur": 399.0,
-      "discount_percent": 55.1,
-      "available": true,
-      "url": "https://www.gong-galaxy.com/en/products/gong-foil-front-wing-fluid-h-oc15683",
-      "image_url": "https://cdn.shopify.com/s/files/1/0791/5975/5071/files/1500-24-FRONT_WING-FLUID_H-M87-01_52fbe545-a170-4195-9a49-9b8a10789393.png?v=1783104404",
-      "collection": "Front Wings",
-      "item_type": "front_wing",
-      "product_type": "second_life",
-      "tags": [
-        "crm_wingexpert",
-        "main_collection:occasions-frontwing",
-        "occasion"
-      ],
-      "updated_at": "2026-12-27T13:57:52+01:00",
-      "variant_count": 1,
-      "variant_ids": [
-        "57673247261047"
-      ],
-      "variant_base": "3XS",
-      "variant_sizes": [],
       "variant_colors": [],
       "is_new": false
     },
@@ -821,7 +761,7 @@
         "main_collection:occasions-frontwing",
         "occasion"
       ],
-      "updated_at": "2026-12-27T13:57:52+01:00",
+      "updated_at": "2026-12-28T17:09:07+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57676906758519"
@@ -851,7 +791,7 @@
         "main_collection:occasions-planches-gonflables-wingboard",
         "occasion"
       ],
-      "updated_at": "2026-12-27T13:57:54+01:00",
+      "updated_at": "2026-12-28T17:09:08+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57847475077495"
@@ -883,7 +823,7 @@
         "main_collection:occasions-planches-gonflables-wingboard",
         "occasion"
       ],
-      "updated_at": "2026-12-27T13:57:54+01:00",
+      "updated_at": "2026-12-28T17:09:08+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57848043536759"
@@ -913,7 +853,7 @@
         "main_collection:occasions-planches-gonflables-wingboard",
         "occasion"
       ],
-      "updated_at": "2026-12-27T13:57:54+01:00",
+      "updated_at": "2026-12-28T17:09:08+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57847474782583"
@@ -945,7 +885,7 @@
         "main_collection:occasions-planches-gonflables-wingboard",
         "occasion"
       ],
-      "updated_at": "2026-12-27T13:57:54+01:00",
+      "updated_at": "2026-12-28T17:09:08+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57847473242487"
@@ -973,7 +913,7 @@
         "main_collection:occasions-planches-gonflables-wingboard",
         "occasion"
       ],
-      "updated_at": "2026-12-27T13:57:54+01:00",
+      "updated_at": "2026-12-28T17:09:08+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57848079548791"
@@ -985,72 +925,6 @@
       "variant_colors": [
         "Green"
       ],
-      "is_new": false
-    },
-    {
-      "id": "product-15634361778551",
-      "title": "Wing foil Board Inflatable HIPE Perf - 5'10 Blue Second Hand 16522",
-      "variant_title": "5'10 / Blue",
-      "price_eur": 279.0,
-      "compare_at_price_eur": 629.0,
-      "discount_percent": 55.6,
-      "available": true,
-      "url": "https://www.gong-galaxy.com/en/products/gong-foil-board-inflatable-hipe-perf-1-oc16522",
-      "image_url": "https://cdn.shopify.com/s/files/1/0791/5975/5071/files/1500-24-WING_BOARD-HIPE-PERF-5_3-GONGWING-01_0611f13f-a7eb-4f8b-af44-cc522c37bb68.png?v=1760016804",
-      "collection": "Inflatable Wing Boards",
-      "item_type": "inflatable_wing_board",
-      "product_type": "second_life",
-      "tags": [
-        "crm_wingdebutant",
-        "dropzone2026",
-        "great-deals-40",
-        "great-deals-50",
-        "main_collection:occasions-planches-gonflables-wingboard",
-        "occasion"
-      ],
-      "updated_at": "2026-12-27T13:57:54+01:00",
-      "variant_count": 1,
-      "variant_ids": [
-        "57848055234935"
-      ],
-      "variant_base": "5'10",
-      "variant_sizes": [
-        "Blue"
-      ],
-      "variant_colors": [],
-      "is_new": false
-    },
-    {
-      "id": "product-15636497564023",
-      "title": "Wing foil Board Inflatable HIPE Perf - 5'10 Blue Second Hand 16576",
-      "variant_title": "5'10 / Blue",
-      "price_eur": 279.0,
-      "compare_at_price_eur": 629.0,
-      "discount_percent": 55.6,
-      "available": true,
-      "url": "https://www.gong-galaxy.com/en/products/gong-foil-board-inflatable-hipe-perf-1-oc16576",
-      "image_url": "https://cdn.shopify.com/s/files/1/0791/5975/5071/files/1500-24-WING_BOARD-HIPE-PERF-5_3-GONGWING-01_0611f13f-a7eb-4f8b-af44-cc522c37bb68.png?v=1760016804",
-      "collection": "Inflatable Wing Boards",
-      "item_type": "inflatable_wing_board",
-      "product_type": "second_life",
-      "tags": [
-        "crm_wingdebutant",
-        "dropzone2026",
-        "great-deals-40",
-        "great-deals-50",
-        "main_collection:occasions-planches-gonflables-wingboard",
-        "occasion"
-      ],
-      "updated_at": "2026-12-27T13:57:54+01:00",
-      "variant_count": 1,
-      "variant_ids": [
-        "57856174489975"
-      ],
-      "variant_base": "5'10",
-      "variant_sizes": [
-        "Blue"
-      ],
-      "variant_colors": [],
       "is_new": false
     },
     {
@@ -1071,7 +945,7 @@
         "main_collection:occasions-planches-gonflables-wingboard",
         "occasion"
       ],
-      "updated_at": "2026-12-27T13:57:54+01:00",
+      "updated_at": "2026-12-28T17:09:08+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57847775265143"
@@ -1103,7 +977,7 @@
         "main_collection:occasions-planches-gonflables-wingboard",
         "occasion"
       ],
-      "updated_at": "2026-12-27T13:57:54+01:00",
+      "updated_at": "2026-12-28T17:09:08+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57847896146295"
@@ -1115,39 +989,6 @@
       "variant_colors": [
         "Green"
       ],
-      "is_new": false
-    },
-    {
-      "id": "product-15634112840055",
-      "title": "Wing foil Board Inflatable HIPE Perf - 5'5 BLUE Second Hand 16380",
-      "variant_title": "5'5 / BLUE",
-      "price_eur": 315.0,
-      "compare_at_price_eur": 629.0,
-      "discount_percent": 49.9,
-      "available": true,
-      "url": "https://www.gong-galaxy.com/en/products/gong-wing-foil-board-inflatable-hipe-perf-5-oc16380",
-      "image_url": "https://cdn.shopify.com/s/files/1/0791/5975/5071/files/01-25-1500-WING-BOARD-INFLATABLE-HIPE_PERF-GONGWING-HOVER.png?v=1771408293",
-      "collection": "Inflatable Wing Boards",
-      "item_type": "inflatable_wing_board",
-      "product_type": "second_life",
-      "tags": [
-        "crm_wingdebutant",
-        "gift26",
-        "great-deals-30",
-        "great-deals-40",
-        "main_collection:occasions-planches-gonflables-wingboard",
-        "occasion"
-      ],
-      "updated_at": "2026-12-27T13:57:54+01:00",
-      "variant_count": 1,
-      "variant_ids": [
-        "57847484252535"
-      ],
-      "variant_base": "5'5",
-      "variant_sizes": [
-        "BLUE"
-      ],
-      "variant_colors": [],
       "is_new": false
     },
     {
@@ -1168,7 +1009,7 @@
         "main_collection:occasions-frontwing",
         "occasion"
       ],
-      "updated_at": "2026-12-27T13:57:52+01:00",
+      "updated_at": "2026-12-28T17:09:07+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57517123928439"
@@ -1199,7 +1040,7 @@
         "main_collection:occasions-frontwing",
         "occasion"
       ],
-      "updated_at": "2026-12-27T13:57:52+01:00",
+      "updated_at": "2026-12-28T17:09:07+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57545074213239"
@@ -1232,7 +1073,7 @@
         "occasion",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-27T13:57:53+01:00",
+      "updated_at": "2026-12-28T17:09:08+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57852397551991"
@@ -1243,37 +1084,6 @@
       ],
       "variant_colors": [
         "Pink"
-      ],
-      "is_new": false
-    },
-    {
-      "id": "product-15632930111863",
-      "title": "Foil Front Wing Hyper Trail V3 Atmo - Pro Team Series - Carbon HM S / Black Second Hand 16272",
-      "variant_title": "Carbon HM / S / Black",
-      "price_eur": 359.0,
-      "compare_at_price_eur": 469.0,
-      "discount_percent": 23.5,
-      "available": true,
-      "url": "https://www.gong-galaxy.com/en/products/gong-front-wing-hyper-trail-atmo-oc16272",
-      "image_url": "https://cdn.shopify.com/s/files/1/0791/5975/5071/files/26-1500-FOIL-STABS-PRO_TEAM_SERIES-FRONT_WING-HYPER_TRAIL-GONGFOIL-01_709b1b84-934d-49cf-ab17-793a7aa5967e.jpg?v=1781174036",
-      "collection": "Front Wings",
-      "item_type": "front_wing",
-      "product_type": "second_life",
-      "tags": [
-        "main_collection:occasions-frontwing",
-        "occasion"
-      ],
-      "updated_at": "2026-12-27T13:57:52+01:00",
-      "variant_count": 1,
-      "variant_ids": [
-        "57842324832631"
-      ],
-      "variant_base": "Carbon HM",
-      "variant_sizes": [
-        "S"
-      ],
-      "variant_colors": [
-        "Black"
       ],
       "is_new": false
     },
@@ -1299,7 +1109,7 @@
         "occasion",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-27T13:57:53+01:00",
+      "updated_at": "2026-12-28T17:09:08+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57715138199927"
@@ -1331,7 +1141,7 @@
         "occasion",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-27T13:57:53+01:00",
+      "updated_at": "2026-12-28T17:09:08+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57852396732791"
@@ -1361,7 +1171,7 @@
         "great-deals-30",
         "main_collection:occasions-wings"
       ],
-      "updated_at": "2026-12-27T13:57:52+01:00",
+      "updated_at": "2026-12-28T17:09:06+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57868846399863"
@@ -1392,7 +1202,7 @@
         "occasion",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-27T13:57:53+01:00",
+      "updated_at": "2026-12-28T17:09:08+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57511896875383"
@@ -1427,7 +1237,7 @@
         "occasion",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-27T13:57:52+01:00",
+      "updated_at": "2026-12-28T17:09:07+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57711520448887"
@@ -1461,7 +1271,7 @@
         "occasion",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-27T13:57:52+01:00",
+      "updated_at": "2026-12-28T17:09:07+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57842251891063"
@@ -1488,7 +1298,7 @@
         "main_collection:occasions-wings",
         "occasion"
       ],
-      "updated_at": "2026-12-27T13:57:52+01:00",
+      "updated_at": "2026-12-28T17:09:06+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57824741523831"
@@ -1521,7 +1331,7 @@
         "occasion",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-27T13:57:53+01:00",
+      "updated_at": "2026-12-28T17:09:08+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57486758871415"
@@ -1554,7 +1364,7 @@
         "occasion",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-27T13:57:52+01:00",
+      "updated_at": "2026-12-28T17:09:07+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57712311075191"
@@ -1585,7 +1395,7 @@
         "occasion",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-27T13:57:52+01:00",
+      "updated_at": "2026-12-28T17:09:07+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57712359899511"
@@ -1616,7 +1426,7 @@
         "occasion",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-27T13:57:52+01:00",
+      "updated_at": "2026-12-28T17:09:07+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57712499622263"
@@ -1647,7 +1457,7 @@
         "occasion",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-27T13:57:52+01:00",
+      "updated_at": "2026-12-28T17:09:07+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57712552968567"
@@ -1678,7 +1488,7 @@
         "occasion",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-27T13:57:52+01:00",
+      "updated_at": "2026-12-28T17:09:07+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57740408291703"
@@ -1688,38 +1498,6 @@
         "4'7"
       ],
       "variant_colors": [],
-      "is_new": false
-    },
-    {
-      "id": "product-15633705894263",
-      "title": "Foil Front Wing Ultra Trail V3 Atmo - Pro Team Series - Carbon HM XL / Black Second Hand 16322",
-      "variant_title": "Carbon HM / XL / Black",
-      "price_eur": 499.0,
-      "compare_at_price_eur": 649.0,
-      "discount_percent": 23.1,
-      "available": true,
-      "url": "https://www.gong-galaxy.com/en/products/gong-foil-front-wing-ultra-trail-atmo-oc16322",
-      "image_url": "https://cdn.shopify.com/s/files/1/0791/5975/5071/files/26-1500-FOIL-STABS-PRO_TEAM_SERIES-FRONT_WING-ULTRA_TRAIL-GONGFOIL-01_ec8b6fb1-e529-41bc-aff3-b052bc0b9350.jpg?v=1781174048",
-      "collection": "Front Wings",
-      "item_type": "front_wing",
-      "product_type": "second_life",
-      "tags": [
-        "LONGSIZE",
-        "main_collection:occasions-frontwing",
-        "occasion"
-      ],
-      "updated_at": "2026-12-27T13:57:52+01:00",
-      "variant_count": 1,
-      "variant_ids": [
-        "57845351514487"
-      ],
-      "variant_base": "Carbon HM",
-      "variant_sizes": [
-        "XL"
-      ],
-      "variant_colors": [
-        "Black"
-      ],
       "is_new": false
     },
     {
@@ -1741,7 +1519,7 @@
         "occasion",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-27T13:57:52+01:00",
+      "updated_at": "2026-12-28T17:09:07+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57712480256375"
@@ -1749,38 +1527,6 @@
       "variant_base": "FSP PRO",
       "variant_sizes": [
         "4'5"
-      ],
-      "variant_colors": [],
-      "is_new": false
-    },
-    {
-      "id": "product-15640358879607",
-      "title": "Wing Foil Board Stunt FSP Pro - FSP PRO 4'11 Second Hand 16656",
-      "variant_title": "FSP PRO / 4'11",
-      "price_eur": 525.0,
-      "compare_at_price_eur": 1049.0,
-      "discount_percent": 50.0,
-      "available": true,
-      "url": "https://www.gong-galaxy.com/en/products/gong-wing-foil-board-stunt-fsp-pro-26-oc16656",
-      "image_url": "https://cdn.shopify.com/s/files/1/0791/5975/5071/files/25-1500-WING_BOARD-2026-FSP_PRO-STUNT-4_7-GONGWING-01_46d7c198-8b3e-4890-8bab-db7ad32caa9b.png?v=1789663900",
-      "collection": "Rigid Wingboards",
-      "item_type": "rigid_board",
-      "product_type": "second_life",
-      "tags": [
-        "board_rigide",
-        "gift26",
-        "main_collection:occasions-planches-rigides-wingboard",
-        "occasion",
-        "OVERSIZE"
-      ],
-      "updated_at": "2026-12-27T13:57:52+01:00",
-      "variant_count": 1,
-      "variant_ids": [
-        "57870830043511"
-      ],
-      "variant_base": "FSP PRO",
-      "variant_sizes": [
-        "4'11"
       ],
       "variant_colors": [],
       "is_new": false
@@ -1804,7 +1550,7 @@
         "occasion",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-27T13:57:52+01:00",
+      "updated_at": "2026-12-28T17:09:07+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57842224562551"
@@ -1815,41 +1561,6 @@
       ],
       "variant_colors": [
         "SKB SKY BLUE"
-      ],
-      "is_new": false
-    },
-    {
-      "id": "product-15545996575095",
-      "title": "Wing Pulse Race Aramid CZ - Second Choix - Aramid CZ 3,5 m\u00b2 / Sky blue Second Hand 14838",
-      "variant_title": "Aramid CZ / 3,5 m\u00b2 / Sky blue",
-      "price_eur": 549.0,
-      "compare_at_price_eur": 1349.0,
-      "discount_percent": 59.3,
-      "available": true,
-      "url": "https://www.gong-galaxy.com/en/products/gong-wing-pulse-race-aramid-cz-5-oc14838",
-      "image_url": "https://cdn.shopify.com/s/files/1/0791/5975/5071/files/25-1500-WING-PRO_TEAM_SERIES-ARAMID_CZ-PULSE_RACE-SKYBLUES-GONGWING-01_5b89d65f-0d9e-45b0-a1dc-4b0ced56d82a.jpg?v=1787730239",
-      "collection": "Wings",
-      "item_type": "wing",
-      "product_type": "second_life",
-      "tags": [
-        "crm_wingexpert",
-        "dropzone2026",
-        "great-deals-20",
-        "LONGSIZE",
-        "main_collection:occasions-wings",
-        "occasion"
-      ],
-      "updated_at": "2026-12-27T13:57:52+01:00",
-      "variant_count": 1,
-      "variant_ids": [
-        "57411785818487"
-      ],
-      "variant_base": "Aramid CZ",
-      "variant_sizes": [
-        "3,5 m\u00b2"
-      ],
-      "variant_colors": [
-        "Sky blue"
       ],
       "is_new": false
     },
@@ -1872,7 +1583,7 @@
         "occasion",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-27T13:57:53+01:00",
+      "updated_at": "2026-12-28T17:09:08+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57318942376311"
@@ -1905,7 +1616,7 @@
         "occasion",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-27T13:57:53+01:00",
+      "updated_at": "2026-12-28T17:09:08+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57803081548151"
@@ -1942,7 +1653,7 @@
         "OVERSIZE",
         "PIM"
       ],
-      "updated_at": "2026-12-27T13:57:52+01:00",
+      "updated_at": "2026-12-28T17:09:07+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57842219909495"
@@ -1971,7 +1682,7 @@
         "occasion",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-27T13:57:53+01:00",
+      "updated_at": "2026-12-28T17:09:08+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57803062870391"
@@ -2002,7 +1713,7 @@
         "main_collection:occasions-planche-supfoil",
         "occasion"
       ],
-      "updated_at": "2026-12-27T13:57:53+01:00",
+      "updated_at": "2026-12-28T17:09:08+01:00",
       "variant_count": 1,
       "variant_ids": [
         "55982174372215"
@@ -2031,7 +1742,7 @@
         "occasion",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-27T13:57:52+01:00",
+      "updated_at": "2026-12-28T17:09:07+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57786915422583"
@@ -2041,36 +1752,6 @@
         "5'2"
       ],
       "variant_colors": [],
-      "is_new": false
-    },
-    {
-      "id": "product-15639847272823",
-      "title": "Wing Droid Light - Team Series - Aramid Light 4 m\u00b2 / White Sky Blue Second Hand 16672",
-      "variant_title": "Aramid Light / 4 m\u00b2 / White Sky Blue",
-      "price_eur": 649.0,
-      "compare_at_price_eur": 819.0,
-      "discount_percent": 20.8,
-      "available": true,
-      "url": "https://www.gong-galaxy.com/en/products/gong-wing-droid-light-26-oc16672",
-      "image_url": "https://cdn.shopify.com/s/files/1/0791/5975/5071/files/26-1500-WING-TEAM_SERIES-2026-LIGHT-ARAMID-DROID-SKYBLUE-GONGWING-01_98854471-6895-45d5-b8a5-d1700e00d4c4.jpg?v=1778679943",
-      "collection": "Wings",
-      "item_type": "wing",
-      "product_type": "second_life",
-      "tags": [
-        "main_collection:occasions-wings"
-      ],
-      "updated_at": "2026-12-27T13:57:52+01:00",
-      "variant_count": 1,
-      "variant_ids": [
-        "57868837585271"
-      ],
-      "variant_base": "Aramid Light",
-      "variant_sizes": [
-        "4 m\u00b2"
-      ],
-      "variant_colors": [
-        "White Sky Blue"
-      ],
       "is_new": false
     },
     {
@@ -2092,7 +1773,7 @@
         "occasion",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-27T13:57:53+01:00",
+      "updated_at": "2026-12-28T17:09:08+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57632539443575"
@@ -2124,7 +1805,7 @@
         "main_collection:occasions-wings",
         "occasion"
       ],
-      "updated_at": "2026-12-27T13:57:52+01:00",
+      "updated_at": "2026-12-28T17:09:06+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57763338223991"
@@ -2157,7 +1838,7 @@
         "occasion",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-27T13:57:52+01:00",
+      "updated_at": "2026-12-28T17:09:07+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57787213185399"
@@ -2189,7 +1870,7 @@
         "occasion",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-27T13:57:52+01:00",
+      "updated_at": "2026-12-28T17:09:07+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57842224333175"
@@ -2220,7 +1901,7 @@
         "occasion",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-27T13:57:52+01:00",
+      "updated_at": "2026-12-28T17:09:07+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57852395684215"
@@ -2252,7 +1933,7 @@
         "main_collection:occasions-wings",
         "occasion"
       ],
-      "updated_at": "2026-12-27T13:57:52+01:00",
+      "updated_at": "2026-12-28T17:09:06+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57763334914423"
@@ -2284,7 +1965,7 @@
         "main_collection:occasions-wings",
         "occasion"
       ],
-      "updated_at": "2026-12-27T13:57:52+01:00",
+      "updated_at": "2026-12-28T17:09:06+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57800607629687"
@@ -2317,7 +1998,7 @@
         "occasion",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-27T13:57:53+01:00",
+      "updated_at": "2026-12-28T17:09:08+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57448393245047"
@@ -2346,7 +2027,7 @@
         "occasion",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-27T13:57:52+01:00",
+      "updated_at": "2026-12-28T17:09:07+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57803093377399"
@@ -2379,7 +2060,7 @@
         "main_collection:wing-foil-wings",
         "occasion"
       ],
-      "updated_at": "2026-12-27T13:57:52+01:00",
+      "updated_at": "2026-12-28T17:09:06+01:00",
       "variant_count": 8,
       "variant_ids": [
         "57148638953847",
@@ -2426,7 +2107,7 @@
         "occasion",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-27T13:57:52+01:00",
+      "updated_at": "2026-12-28T17:09:07+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57842220597623"
@@ -2457,7 +2138,7 @@
         "main_collection:occasions-wings",
         "occasion"
       ],
-      "updated_at": "2026-12-27T13:57:52+01:00",
+      "updated_at": "2026-12-28T17:09:06+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57352568963447"
@@ -2489,7 +2170,7 @@
         "main_collection:occasions-wings",
         "occasion"
       ],
-      "updated_at": "2026-12-27T13:57:52+01:00",
+      "updated_at": "2026-12-28T17:09:06+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57813006319991"
@@ -2521,7 +2202,7 @@
         "main_collection:occasions-mats",
         "occasion"
       ],
-      "updated_at": "2026-12-27T13:57:53+01:00",
+      "updated_at": "2026-12-28T17:09:07+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57754840662391"
@@ -2550,7 +2231,7 @@
         "occasion",
         "OVERSIZE"
       ],
-      "updated_at": "2026-12-27T13:57:52+01:00",
+      "updated_at": "2026-12-28T17:09:07+01:00",
       "variant_count": 1,
       "variant_ids": [
         "57852384412023"
@@ -2586,7 +2267,7 @@
         "main_collection:wing-foil-wings",
         "occasion"
       ],
-      "updated_at": "2026-12-27T13:57:52+01:00",
+      "updated_at": "2026-12-28T17:09:06+01:00",
       "variant_count": 11,
       "variant_ids": [
         "54893623312759",
